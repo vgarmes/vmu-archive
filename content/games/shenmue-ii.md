@@ -11,8 +11,8 @@ European disc's (in English, French, German and Spanish) are `pal`.
 
 The first game stores its art the same way, under the same names, and twelve of
 the screens are pixel for pixel the same; see [Shenmue](shenmue.md).
-[Yu Suzuki Game Works Vol. 1](yu-suzuki-game-works-vol-1.md) carries another
-version of the same pack.
+Yu Suzuki Game Works Vol. 1 carries another version of the same pack, and the
+save code; see [below](#yu-suzuki-game-works-vol-1).
 
 ## What's on the disc
 
@@ -68,3 +68,40 @@ On the European disc alone, in English, French, German and Spanish (`_E`,
 
 Nothing here animates by itself; whether the game cycles any of these screens
 wasn't traced.
+
+## Yu Suzuki Game Works Vol. 1
+
+Scripts: `tools/disc-extraction/game-works/`. Dump: Redump `Yu Suzuki Game
+Works Vol. 1 (Japan)` (610-8099 V1.002, 2001-11-01), a Japanese compilation of
+Hang-On, Space Harrier, Out Run, After Burner II and Power Drift sold with a
+book. Its menu, `1ST_READ.BIN` (`YSC.BIN` is the same program without its first
+64 KB), carries Shenmue II's VMU module and save code, and `/MISC/COLD.BIN` a
+version of this pack. None of it is archived as a game of its own.
+
+The pack has the Japanese disc's names, with the same 17 screens and 29
+sprites. Fifteen of the screens are entries here, pixel for pixel: the
+Japanese disc's 13, and the European disc's Save complete and Save failed in
+English (as `OK_US` and `NG_US`). Two exist on this disc alone and aren't
+archived: Now Loading and Now Saving, each over "Don't Remove the VMU". The
+Japanese disc's say "Don't Pull VM Out." there, and the European Now Saving
+says "VM" for "VMU".
+
+At start-up `0x8C0C2660` loads every entry by name from the list at
+`0x8C22C6B0`; `0x8C0C2F20` copies entry _n_ into the 48x32 buffer, which goes
+out through `pdLcd`'s write (`0x8C1F1640`, version 1.04). Outside the module
+the menu shows four of them: the logo, what it rests on (`0x8C15658A`,
+`0x8C157F20`, `0x8C157F60`, `0x8C1B3ECA`), Now Saving (`0x8C157EC0`), then
+Save complete (`0x8C157EEE`) or Save failed (`0x8C157F40`). The rest, Now
+Loading among them, is carried but never shown.
+
+The save code (`0x8C05A0E0`) builds a header with the VMU name SHENMUE2 and the
+description シェンムー　２, and one of five icons, 3 frames at speed 10
+(palettes at `0x8C221ECC`, frames at `0x8C221F6C`): the five save icons here,
+pixel for pixel. The menu calls it for mode 3 (`0x8C1576C4`, `0x8C1576F0`),
+which writes `SHENMUE2_SYS`, Shenmue II's system file, with icon 0. Why it
+does wasn't traced, nor the mode of its third call (`0x8C15772E`).
+
+Of the five games, Hang-On's `/HANGON/HANGON.EMU` (loaded at `0x0C400000`)
+links `pdLcd` 1.03 with the rest of Sega's libraries, but no code in it sends a
+screen. Out Run, After Burner II and Power Drift don't link it, and Space
+Harrier's `/HARRIER/HARRIER.PKS` is packed and wasn't searched.
