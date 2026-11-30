@@ -1,0 +1,13 @@
+{
+	"title": "Dead or Alive 2 logo",
+	"gameId": "dead-or-alive-2",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffefffffeff3bfe6ffb183f10ff2ef83c129a7f2eb5fcc98b7eaeb5fcc2aa7eaeb43ec9a0c40ea9fe9b810ea0adfe383745a29c1c737395969868ff7bffdfbdc6fffdffdfffbfffffffdffffffffffffffffffffffffffff000000000000c64c76122a67a8aa552a2a81aeaa562a2ae7a8ea553a2a84c6ac752ba467000000000000000000000000000000000000000000000000000000000000"
+	],
+	"tags": ["logo"],
+	"hash": "af6a43539d2db4202ba36bba2becfd54ea07bbd5",
+	"added": "2026-11-30"
+}

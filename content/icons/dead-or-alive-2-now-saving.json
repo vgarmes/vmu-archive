@@ -1,0 +1,13 @@
+{
+	"title": "Now saving",
+	"gameId": "dead-or-alive-2",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffefffffeff3bfe6ffb183f10ff2ef83c129a7f2eb5fcc98b7eaeb5fcc2aa7eaeb43ec9a0c40ea9fe9b810ea0adfe383745a29c1c737395969868ff7bffdfbdc6fffdffdfffbfffffffdffffffffffffffffffffffffffff0000000000009744e4aa5e00d5448aab5000d554eaab5600b5542eaad2009728ea4a5ea0000000000000000000000000000000000000000000000000000000000000"
+	],
+	"tags": ["memory-card"],
+	"hash": "9ee17e10799fd10a9674dbf4cc942ad56c25bca5",
+	"added": "2026-11-30"
+}

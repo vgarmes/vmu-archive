@@ -190,7 +190,10 @@
 		"name": "Daytona USA"
 	},
 	"dead-or-alive-2": {
-		"name": "Dead or Alive 2"
+		"name": "Dead or Alive 2",
+		"publisher": "Tecmo",
+		"year": 2000,
+		"cover": "dead-or-alive-2-logo"
 	},
 	"death-crimson-ox": {
 		"name": "Death Crimson OX"

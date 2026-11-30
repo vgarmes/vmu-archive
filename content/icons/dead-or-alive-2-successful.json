@@ -1,0 +1,13 @@
+{
+	"title": "Successful",
+	"gameId": "dead-or-alive-2",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffefffffeff3bfe6ffb183f10ff2ef83c129a7f2eb5fcc98b7eaeb5fcc2aa7eaeb43ec9a0c40ea9fe9b810ea0adfe383745a29c1c737395969868ff7bffdfbdc6fffdffdfffbfffffffdffffffffffffffffffffffffffff000000000000ea666eeea8508a888888a850ea88eeeea8502a888228a800ee666ee8ee50000000000000000000000000000000000000000000000000000000000000"
+	],
+	"tags": ["memory-card"],
+	"hash": "1c0ac5d29f292fef74238c740f44436d3088cd22",
+	"added": "2026-11-30"
+}

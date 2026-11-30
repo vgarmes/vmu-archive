@@ -1,0 +1,13 @@
+{
+	"title": "Auto save on",
+	"gameId": "dead-or-alive-2",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffefffffeff3bfe6ffb183f10ff2ef83c129a7f2eb5fcc98b7eaeb5fcc2aa7eaeb43ec9a0c40ea9fe9b810ea0adfe383745a29c1c737395969868ff7bffdfbdc6fffdffdfffbfffffffdffffffffffffffffffffffffffff0000000000004aee72533a4aaa4a45542b4aaa4a75572b4aea4a17542ac0ae4e75233a4a000000000000000000000000000000000000000000000000000000000000"
+	],
+	"tags": ["logo", "memory-card"],
+	"hash": "1834179cee3c630f5f08c775da9cb39e5daeaf2c",
+	"added": "2026-11-30"
+}

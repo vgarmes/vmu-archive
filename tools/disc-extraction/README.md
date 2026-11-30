@@ -79,7 +79,7 @@ Every game so far did it differently. What has turned up:
   a table of rectangles and bitmaps), Space Channel 5: Part 2, Napple Tale,
   Cool Cool Toon, Guilty Gear X, Grandia II (its overlays pick the screen
   through a pointer the program copies to a fixed address), Mars Matrix
-  (whose boot file is named `00MMXDC.BIN`).
+  (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2.
 - In the game's own program, loaded by a small `1ST_READ.BIN`: Metropolis
   Street Racer's `MSR.BIN` (it runs from `0x8C010000`; string pointers give
   the base away), and Rainbow Cotton's overlays `TITLE.BIN`, `GAME.BIN`,
@@ -124,7 +124,7 @@ colour textures; the real art was found by following the code that loads it.
 
 | Encoding                 | Example                                                                                                                                                                                                                    |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 bit per dot, as shown  | Moero! Justice Gakuen, Ikaruga, Rainbow Cotton, Cool Cool Toon, Shenmue 1 and 2 (with a width and height byte), Space Channel 5 (with a rectangle)                                                                         |
+| 1 bit per dot, as shown  | Moero! Justice Gakuen, Ikaruga, Rainbow Cotton, Cool Cool Toon, Shenmue 1 and 2 (with a width and height byte), Space Channel 5 (with a rectangle), Dead or Alive 2                                                        |
 | 1 bit per dot, low first | Metropolis Street Racer: bit 0 of each byte is the leftmost dot                                                                                                                                                            |
 | 1 bit per dot, a sheet   | Code: Veronica: one 128x128 sheet, cut by a rectangle table into every screen's parts                                                                                                                                      |
 | 1 bit per dot, rotated   | Bangaioh, Crazy Taxi 2, Grandia II, Jet Set Radio, Space Channel 5: Part 2, Typing E-Keikaku, Virtua Tennis 2: turned 180°, as the LCD takes it; Resident Evil 2 stores its rows mirrored and copies them bottom row first |
@@ -228,6 +228,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Resident Evil 3: Nemesis         | JP V1.002 and EU V1.000 (2000, Capcom), Redump             | [`re3/`](re3/)                                       | [resident-evil-3-nemesis](../../content/games/resident-evil-3-nemesis.md)                                                 |
 | Spider-Man                       | US (2001, Activision), Redump                              | [`spider-man/`](spider-man/)                         | [spider-man](../../content/games/spider-man.md)                                                                           |
 | Mars Matrix                      | JP V1.000 (2000, Capcom), Redump                           | [`mars-matrix/`](mars-matrix/)                       | [mars-matrix](../../content/games/mars-matrix.md)                                                                         |
+| Dead or Alive 2                  | JP V1.001 (2000, Tecmo), Redump                            | [`doa2/`](doa2/)                                     | [dead-or-alive-2](../../content/games/dead-or-alive-2.md)                                                                 |
 | Grandia II                       | JP V1.001 and EU V1.000 (2000, Game Arts), Redump          | [`grandia-2/`](grandia-2/)                           | [grandia-2](../../content/games/grandia-2.md)                                                                             |
 | Record of Lodoss War             | JP Rev A, Redump                                           | [`lodoss/`](lodoss/)                                 | none: it draws nothing on the VMU (see its README)                                                                        |
 | Visual Memory Unit, Dreamcast    | US v1.05, JP v1.004 VMU BIOS, `dc_boot.bin`                | [`bios/`](bios/)                                     | [visual-memory-unit](../../content/games/visual-memory-unit.md), [dreamcast](../../content/games/dreamcast.md)            |
