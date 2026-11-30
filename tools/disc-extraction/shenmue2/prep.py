@@ -4,8 +4,11 @@
 
 Writes one PNG and sidecar per 48x32 screen the archive doesn't have yet. The
 sprites (digits and QTE buttons) are left out: the game draws them onto other
-screens at run time. Only the screens in Japanese get region ntsc-j: the Japanese
-release carries both languages, and the English ones are in every release.
+screens at run time. Works on the Japanese disc's COLD.BIN and the European
+one's. The two packs share the logo, PK and the battle screens; the memory card
+messages differ, and each release's program looks up only its own. So the
+Japanese disc's (in Japanese and English) get region ntsc-j and the European
+disc's (English, French, German, Spanish) get pal.
 """
 import json
 import shutil
@@ -16,8 +19,11 @@ GAME = 'Shenmue II'
 GAME_ID = 'shenmue-ii'  # its id in content/games.json
 REPO = Path(__file__).resolve().parents[3]
 BASE = dict(game=GAME, publisher='Sega', year=2001)
-# Region only on the screens in Japanese; the English ones are in every release.
-JAPANESE_TEXT = {'LOAD_JP', 'SAVE_JP', 'OK_JP', 'NG_JP', 'RSM_JP', 'RSM_OK', 'RSM_NG'}
+# The memory card messages each release's program looks up, and no other.
+JAPAN_ONLY = {'LOAD_JP', 'LOAD_US', 'SAVE_JP', 'SAVE_US', 'OK_JP', 'OK_US', 'NG_JP', 'NG_US',
+              'RSM_JP', 'RSM_US', 'RSM_OK', 'RSM_NG'}
+LANGUAGES = {'E': '', 'F': ' (French)', 'G': ' (German)', 'S': ' (Spanish)'}
+EUROPE_ONLY = {f'{m}_{l}' for m in ('SAVE', 'OK', 'NG') for l in LANGUAGES}
 CARD = ['memory-card']
 # name: (title, tags)
 TITLES = {
@@ -38,7 +44,18 @@ TITLES = {
     'BT_START': ('Battle start', ['status']),
     'BT_COUNT': ('Defeated', ['status']),
     'BT_END': ('All defeated', ['status']),
+    **{f'SAVE_{l}': (f'Saving{t}', CARD) for l, t in LANGUAGES.items()},
+    **{f'OK_{l}': (f'Save complete{t}', CARD) for l, t in LANGUAGES.items()},
+    **{f'NG_{l}': (f'Save failed{t}', CARD) for l, t in LANGUAGES.items()},
 }
+
+
+def region(name):
+    if name in JAPAN_ONLY:
+        return {'region': 'ntsc-j'}
+    if name in EUROPE_ONLY:
+        return {'region': 'pal'}
+    return {}
 
 
 def main(out, inbox):
@@ -61,7 +78,7 @@ def main(out, inbox):
         title, tags = TITLES[m['name']]
         stem = f'shenmue2-{m["name"].lower()}'
         shutil.copy(out / 'lcd' / f'{m["name"]}.png', inbox / f'{stem}.png')
-        meta = dict(title=title, **BASE, **({'region': 'ntsc-j'} if m['name'] in JAPANESE_TEXT else {}), tags=tags)
+        meta = dict(title=title, **BASE, **region(m['name']), tags=tags)
         (inbox / f'{stem}.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         written += 1
     print(written, 'pieces to import ->', inbox)
