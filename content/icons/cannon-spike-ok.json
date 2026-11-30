@@ -1,0 +1,13 @@
+{
+	"title": "OK",
+	"gameId": "cannon-spike",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff839e7fffffff019c7fffffff3998ffffffff3991ffffffff3983ffffffff3983ffffffff3991ffffffff3998ffffffff019c7fffffff839e7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+	],
+	"tags": ["memory-card"],
+	"hash": "7170d37609efb5b7740a4a465c3151055d625ecf",
+	"added": "2026-11-30"
+}

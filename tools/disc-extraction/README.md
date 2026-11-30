@@ -79,7 +79,8 @@ Every game so far did it differently. What has turned up:
   a table of rectangles and bitmaps), Space Channel 5: Part 2, Napple Tale,
   Cool Cool Toon, Guilty Gear X, Grandia II (its overlays pick the screen
   through a pointer the program copies to a fixed address), Mars Matrix
-  (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2, Marvel vs. Capcom
+  (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2, Cannon Spike (laid out for
+  `0x0C010000`), Marvel vs. Capcom
   (whose boot file is named `0.BIN`).
 - In the game's own program, loaded by a small `1ST_READ.BIN`: Metropolis
   Street Racer's `MSR.BIN` (it runs from `0x8C010000`; string pointers give
@@ -133,7 +134,7 @@ colour textures; the real art was found by following the code that loads it.
 | 1 bit per dot, inverted  | Power Stone's title (the game inverts it again before sending)                                                                                                                                                             |
 | 1 bit per dot, masked    | Power Stone Mini: each row is the mask's bytes, then the image's                                                                                                                                                           |
 | 1 byte per dot, mirrored | Berserk                                                                                                                                                                                                                    |
-| 1 byte per dot, as shown | Tokyo Bus Guide: `0x0F` lit, 0 not, after a frame count; Resident Evil 3: likewise, no count; Border Down, Guilty Gear X and Mars Matrix: 8 lit, 0 not; Napple Tale: 255 lit, 0 not                                        |
+| 1 byte per dot, as shown | Tokyo Bus Guide: `0x0F` lit, 0 not, after a frame count; Resident Evil 3: likewise, no count; Border Down, Guilty Gear X, Mars Matrix and Cannon Spike: 8 lit, 0 not; Napple Tale: 255 lit, 0 not                          |
 | 1 byte per dot, rows up  | Marvel vs. Capcom: `0x0F` lit, 0 not, bottom row first (its save icon's frames too)                                                                                                                                        |
 | 1 byte per dot, a sheet  | Sonic Shuffle's hand: one 48x32 sheet of 8 (lit) or 0, cut by a rectangle table                                                                                                                                            |
 | A two-colour BMP         | Spider-Man: 8 bits a dot, its palette white then black, black lit, rows bottom up                                                                                                                                          |
@@ -222,6 +223,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Choukou Senki Kikaioh (partly)   | JP V1.003 (1999, Capcom), Redump                           | [`kikaioh/`](kikaioh/)                               | [tech-romancer](../../content/games/tech-romancer.md)                                                                     |
 | Capcom vs. SNK                   | JP Rev A (2000, Capcom), Redump                            | [`cvs/`](cvs/)                                       | [capcom-vs-snk-millennium-fight-2000](../../content/games/capcom-vs-snk-millennium-fight-2000.md)                         |
 | Capcom vs. SNK 2                 | JP V1.001 (2001, Capcom), Redump                           | [`cvs2/`](cvs2/)                                     | [capcom-vs-snk-2](../../content/games/capcom-vs-snk-2.md)                                                                 |
+| Cannon Spike                     | EU V1.000 (2001, Capcom), Redump                           | [`cannon-spike/`](cannon-spike/)                     | [cannon-spike](../../content/games/cannon-spike.md)                                                                       |
 | Virtua Tennis 2                  | EU (2001, Sega), Redump                                    | [`vt2/`](vt2/)                                       | [virtua-tennis-2](../../content/games/virtua-tennis-2.md)                                                                 |
 | Vampire Chronicle                | JP (2000, Capcom), Redump                                  | [`vampire/`](vampire/)                               | [vampire-chronicle-for-matching-service](../../content/games/vampire-chronicle-for-matching-service.md)                   |
 | Rainbow Cotton                   | JP V1.009 (1999, Success), Redump                          | [`rainbow-cotton/`](rainbow-cotton/)                 | [rainbow-cotton](../../content/games/rainbow-cotton.md)                                                                   |

@@ -1,0 +1,13 @@
+{
+	"title": "NG",
+	"gameId": "cannon-spike",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe39c0fffffffe3980fffffffe199ffffffffe199ffffffffe4998fffffffe4998fffffffe619cfffffffe619cfffffffe7180fffffffe71c0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+	],
+	"tags": ["memory-card"],
+	"hash": "095a75a0d9cfc54434ab831d2673d157d04f6f7a",
+	"added": "2026-11-30"
+}

@@ -100,7 +100,11 @@
 		"name": "Caesars Palace 2000"
 	},
 	"cannon-spike": {
-		"name": "Cannon Spike"
+		"name": "Cannon Spike",
+		"publisher": "Capcom",
+		"year": 2000,
+		"aliases": ["Gunspike"],
+		"cover": "cannon-spike-logo"
 	},
 	"canvas": {
 		"name": "Canvas"
