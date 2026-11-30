@@ -1,0 +1,14 @@
+{
+	"title": "Access",
+	"gameId": "capcom-vs-snk-2",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffe0e0e0c0c183c4444447870fc447c7c08307c0444447c183c4444447f1e3c460e0c08307ffffffffffff000738600000000c60c600000039c19c03f807fdef7fee0c0ce639cdb9e60b5ad6b437fa0bc237b5affa0b5af6b5af3a0cda99cdae3a1fffffffee7a30c0d67fe0f42080d6fff3e86180ecbfefd0417fffffdf3c414134cfde04414f141fbfe44141043fbfec61f9249fbfc820c124cf8018307ffffffff01803000000000e0e0000000003f800000000000000000000"
+	],
+	"tags": ["memory-card"],
+	"hash": "3ffc25058fe0cf6ae5afbbd9aa4dd6e978d49c32",
+	"added": "2026-11-30"
+}

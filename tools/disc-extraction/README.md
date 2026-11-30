@@ -70,7 +70,7 @@ Every game so far did it differently. What has turned up:
 **Where it lives.**
 
 - In the program itself, `1ST_READ.BIN`, with no file of its own: Bangaioh,
-  Capcom vs. SNK, Choukou Senki Kikaioh (in its save file's descriptor),
+  Capcom vs. SNK 1 and 2, Choukou Senki Kikaioh (in its save file's descriptor),
   Crazy Taxi 2, Ikaruga, Jet Set Radio, Marvel vs. Capcom 2, Moero! Justice
   Gakuen, Power Stone 1 and 2, Resident Evil Code: Veronica, Sonic Shuffle,
   Street Fighter III 3rd Strike, Super Puzzle Fighter II X, Vampire Chronicle,
@@ -221,6 +221,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Soul Calibur (partly imported)   | US v1.000 (1999, Namco)                                    | [`soulcalibur/`](soulcalibur/)                       | [soul-calibur](../../content/games/soul-calibur.md)                                                                       |
 | Choukou Senki Kikaioh (partly)   | JP V1.003 (1999, Capcom), Redump                           | [`kikaioh/`](kikaioh/)                               | [tech-romancer](../../content/games/tech-romancer.md)                                                                     |
 | Capcom vs. SNK                   | JP Rev A (2000, Capcom), Redump                            | [`cvs/`](cvs/)                                       | [capcom-vs-snk-millennium-fight-2000](../../content/games/capcom-vs-snk-millennium-fight-2000.md)                         |
+| Capcom vs. SNK 2                 | JP V1.001 (2001, Capcom), Redump                           | [`cvs2/`](cvs2/)                                     | [capcom-vs-snk-2](../../content/games/capcom-vs-snk-2.md)                                                                 |
 | Virtua Tennis 2                  | EU (2001, Sega), Redump                                    | [`vt2/`](vt2/)                                       | [virtua-tennis-2](../../content/games/virtua-tennis-2.md)                                                                 |
 | Vampire Chronicle                | JP (2000, Capcom), Redump                                  | [`vampire/`](vampire/)                               | [vampire-chronicle-for-matching-service](../../content/games/vampire-chronicle-for-matching-service.md)                   |
 | Rainbow Cotton                   | JP V1.009 (1999, Success), Redump                          | [`rainbow-cotton/`](rainbow-cotton/)                 | [rainbow-cotton](../../content/games/rainbow-cotton.md)                                                                   |

@@ -1,0 +1,40 @@
+{
+	"kind": "save",
+	"title": "Capcom network file",
+	"gameId": "capcom-vs-snk-2",
+	"region": "ntsc-j",
+	"width": 32,
+	"height": 32,
+	"bpp": 4,
+	"palette": [
+		"#0000ffff",
+		"#1111eeff",
+		"#3333ccff",
+		"#1155ccff",
+		"#4444bbff",
+		"#2277bbff",
+		"#5555aaff",
+		"#2288aaff",
+		"#666699ff",
+		"#2299aaff",
+		"#33aa99ff",
+		"#33cc99ff",
+		"#bbbb44ff",
+		"#cccc33ff",
+		"#eeee11ff",
+		"#ffff00ff"
+	],
+	"frames": [
+		"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb9000000007b70000007b7000000005a90000000000000000000000000000005002cffffff008dffffd800fffffffd2000cfffffff06ffffffff60ffffffffd004effc82220cffd88dffc0fff008eff408ffe400000eff4004ffe0fff000cff608ffd007bb0eff0000ffe0fff000cff608ffd00bbb0eff0000ffe0fff008eff408ffd00bbb0effffffffe0ffffffffd008ffd00bbb0effffffffe0fffffffd0008ffd007bb0eff0000ffe0fff000000508ffe400000eff0000ffe0fff000005a04effc82220eff0330ffe0fff00bbbbb00cfffffff0eff0b30ffe0fff00bbbbb902cffffff0eff0b30ffe0fff00bbbbbb000000000000000000000000000005a7000000000000000000000000000000500ff8000fff00fffffff0fffffffff0000ffe200fff00fffffff0fffffffff0000fffc00fff00fff66660666fff6660300ffffc0fff00fff00000000fff0003a00fffff8fff00fff66660000fff007bb00fffffffff00fffffff0000fff00bbb00fffffffff00fffffff0000fff00bbb00fff4fffff00fff00000000fff00bbb00fff0cffff00fff00000000fff00bbb00fff00cfff00fff66660000fff00bbb00fff004eff00fffffff0000fff00bbb00fff0018ff00fffffff0000fff00bbb70000030000000000000007000007bbbb7000393000b7000000007b70007bbbb"
+	],
+	"animationSpeed": 5,
+	"vmuName": "CAP-MM__NETﾌｧｲﾙ",
+	"description": "カプコン ﾏﾙﾁﾏｯﾁﾝｸﾞ ﾈｯﾄﾜｰｸﾌｧｲﾙ",
+	"source": {
+		"kind": "disc",
+		"file": "/1ST_READ.BIN"
+	},
+	"tags": [],
+	"hash": "5c118b85f4ad62813f236e82e8a69c54359dfc64",
+	"added": "2026-11-30"
+}
