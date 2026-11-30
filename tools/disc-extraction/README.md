@@ -79,7 +79,8 @@ Every game so far did it differently. What has turned up:
   a table of rectangles and bitmaps), Space Channel 5: Part 2, Napple Tale,
   Cool Cool Toon, Guilty Gear X, Grandia II (its overlays pick the screen
   through a pointer the program copies to a fixed address), Mars Matrix
-  (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2.
+  (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2, Marvel vs. Capcom
+  (whose boot file is named `0.BIN`).
 - In the game's own program, loaded by a small `1ST_READ.BIN`: Metropolis
   Street Racer's `MSR.BIN` (it runs from `0x8C010000`; string pointers give
   the base away), and Rainbow Cotton's overlays `TITLE.BIN`, `GAME.BIN`,
@@ -133,6 +134,7 @@ colour textures; the real art was found by following the code that loads it.
 | 1 bit per dot, masked    | Power Stone Mini: each row is the mask's bytes, then the image's                                                                                                                                                           |
 | 1 byte per dot, mirrored | Berserk                                                                                                                                                                                                                    |
 | 1 byte per dot, as shown | Tokyo Bus Guide: `0x0F` lit, 0 not, after a frame count; Resident Evil 3: likewise, no count; Border Down, Guilty Gear X and Mars Matrix: 8 lit, 0 not; Napple Tale: 255 lit, 0 not                                        |
+| 1 byte per dot, rows up  | Marvel vs. Capcom: `0x0F` lit, 0 not, bottom row first (its save icon's frames too)                                                                                                                                        |
 | 1 byte per dot, a sheet  | Sonic Shuffle's hand: one 48x32 sheet of 8 (lit) or 0, cut by a rectangle table                                                                                                                                            |
 | A two-colour BMP         | Spider-Man: 8 bits a dot, its palette white then black, black lit, rows bottom up                                                                                                                                          |
 | Brightness 0–15 per dot  | Sakura Taisen 3: lit where the value is below 8                                                                                                                                                                            |
@@ -208,6 +210,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Crazy Taxi 2                     | US v1.004 (2001, Sega)                                     | [`crazytaxi2/`](crazytaxi2/)                         | [crazy-taxi-2](../../content/games/crazy-taxi-2.md)                                                                       |
 | Typing E-Keikaku                 | JP v1.001 (2001, Gainax)                                   | [`eva-typing/`](eva-typing/)                         | [shinseiki-evangelion-typing-e-keikaku](../../content/games/shinseiki-evangelion-typing-e-keikaku.md)                     |
 | Jet Set Radio                    | JP (2000, Sega), Redump                                    | [`jsr/`](jsr/)                                       | [jet-set-radio](../../content/games/jet-set-radio.md)                                                                     |
+| Marvel vs. Capcom                | JP V1.003 and EU V1.000 (1999, Capcom), Redump             | [`mvc/`](mvc/)                                       | [marvel-vs-capcom](../../content/games/marvel-vs-capcom.md)                                                               |
 | Marvel vs. Capcom 2              | JP (2000, Capcom), Redump                                  | [`mvc2/`](mvc2/)                                     | [marvel-vs-capcom-2](../../content/games/marvel-vs-capcom-2.md)                                                           |
 | Resident Evil Code: Veronica     | JP and EU disc 1 (2000, Capcom), Redump                    | [`cvx/`](cvx/)                                       | [resident-evil-code-veronica](../../content/games/resident-evil-code-veronica.md)                                         |
 | Metropolis Street Racer          | EU Rev B (2000, Sega), Redump                              | [`msr/`](msr/)                                       | [metropolis-street-racer](../../content/games/metropolis-street-racer.md)                                                 |

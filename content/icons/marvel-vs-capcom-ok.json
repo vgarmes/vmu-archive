@@ -1,0 +1,13 @@
+{
+	"title": "OK",
+	"gameId": "marvel-vs-capcom",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000722a000000008a4a000000008a8a000000008b0a000000008a8a000000008a4000000000722a0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+	],
+	"tags": ["memory-card"],
+	"hash": "a7eb60be8d7b0de45fb709129ece1070e5376ce9",
+	"added": "2026-11-30"
+}

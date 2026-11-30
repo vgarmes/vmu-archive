@@ -488,7 +488,11 @@
 		"cover": "mars-matrix-logo"
 	},
 	"marvel-vs-capcom": {
-		"name": "Marvel vs. Capcom"
+		"name": "Marvel vs. Capcom",
+		"publisher": "Capcom",
+		"year": 1999,
+		"aliases": ["Marvel vs. Capcom: Clash of Super Heroes"],
+		"cover": "marvel-vs-capcom-logo"
 	},
 	"marvel-vs-capcom-2": {
 		"name": "Marvel vs. Capcom 2",
