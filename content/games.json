@@ -380,7 +380,11 @@
 		"name": "Half-Life"
 	},
 	"hanagumi-taisen-columns-2": {
-		"name": "Hanagumi Taisen Columns 2"
+		"name": "Hanagumi Taisen Columns 2",
+		"publisher": "Sega",
+		"year": 2000,
+		"aliases": ["Sakura Taisen: Hanagumi Taisen Columns 2"],
+		"cover": "hanagumi-taisen-columns-2-logo"
 	},
 	"head-hunter": {
 		"name": "Head Hunter"

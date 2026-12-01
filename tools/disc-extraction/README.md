@@ -114,6 +114,9 @@ Every game so far did it differently. What has turned up:
 - As small blocks in many files: Sakura Taisen 3's `LCD1` blocks, in its own
   `.LC1` files and inside minigame and battle files.
 - Inside an archive, per character: Soul Calibur's `HUMAN.DAT`.
+- Inside an archive, a file per set of screens: Hanagumi Taisen Columns 2's
+  `.VMD` files in `SYSCG.RQL` (logo, petals, faces, messages, save and load),
+  packed screens after a `TEND` header, the game's layers each showing one.
 - Nowhere: Record of Lodoss War only clears the screen. To tell, follow the
   calls into the LCD library's write (here `pdLcd`, found by its version
   string) back to where the screen pointer is set. pdLcd 1.04's routines are
@@ -127,7 +130,7 @@ colour textures; the real art was found by following the code that loads it.
 
 | Encoding                 | Example                                                                                                                                                                                                                    |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 bit per dot, as shown  | Moero! Justice Gakuen, Ikaruga, Rainbow Cotton, Cool Cool Toon, Shenmue 1 and 2 (with a width and height byte), Space Channel 5 (with a rectangle), Dead or Alive 2                                                        |
+| 1 bit per dot, as shown  | Moero! Justice Gakuen, Ikaruga, Rainbow Cotton, Cool Cool Toon, Shenmue 1 and 2 (with a width and height byte), Space Channel 5 (with a rectangle), Dead or Alive 2, Hanagumi Taisen Columns 2 (its petals inverted)       |
 | 1 bit per dot, low first | Metropolis Street Racer: bit 0 of each byte is the leftmost dot                                                                                                                                                            |
 | 1 bit per dot, a sheet   | Code: Veronica: one 128x128 sheet, cut by a rectangle table into every screen's parts                                                                                                                                      |
 | 1 bit per dot, rotated   | Bangaioh, Crazy Taxi 2, Grandia II, Jet Set Radio, Space Channel 5: Part 2, Typing E-Keikaku, Virtua Tennis 2: turned 180°, as the LCD takes it; Resident Evil 2 stores its rows mirrored and copies them bottom row first |
@@ -224,6 +227,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Capcom vs. SNK                   | JP Rev A (2000, Capcom), Redump                            | [`cvs/`](cvs/)                                       | [capcom-vs-snk-millennium-fight-2000](../../content/games/capcom-vs-snk-millennium-fight-2000.md)                         |
 | Capcom vs. SNK 2                 | JP V1.001 (2001, Capcom), Redump                           | [`cvs2/`](cvs2/)                                     | [capcom-vs-snk-2](../../content/games/capcom-vs-snk-2.md)                                                                 |
 | Cannon Spike                     | EU V1.000 (2001, Capcom), Redump                           | [`cannon-spike/`](cannon-spike/)                     | [cannon-spike](../../content/games/cannon-spike.md)                                                                       |
+| Hanagumi Taisen Columns 2        | JP (2000, Sega), Redump                                    | [`hanagumi-columns-2/`](hanagumi-columns-2/)         | [hanagumi-taisen-columns-2](../../content/games/hanagumi-taisen-columns-2.md)                                             |
 | Virtua Tennis 2                  | EU (2001, Sega), Redump                                    | [`vt2/`](vt2/)                                       | [virtua-tennis-2](../../content/games/virtua-tennis-2.md)                                                                 |
 | Vampire Chronicle                | JP (2000, Capcom), Redump                                  | [`vampire/`](vampire/)                               | [vampire-chronicle-for-matching-service](../../content/games/vampire-chronicle-for-matching-service.md)                   |
 | Rainbow Cotton                   | JP V1.009 (1999, Success), Redump                          | [`rainbow-cotton/`](rainbow-cotton/)                 | [rainbow-cotton](../../content/games/rainbow-cotton.md)                                                                   |

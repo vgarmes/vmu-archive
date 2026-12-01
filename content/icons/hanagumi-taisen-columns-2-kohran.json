@@ -1,0 +1,17 @@
+{
+	"title": "Kohran",
+	"gameId": "hanagumi-taisen-columns-2",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"001ffffffe00003fffffff0000ffffffff0001ffffffff80039fffffff80007fffffffc0009fffffffc0013fffffffc00226ffffffc0020cfdff8fc002c01cfa7fc003dddc38ffc003ffd45bffc003fff5df7fc001def3cfbfc001df6bcf5f80009e65d31f80009dfaefdf00002f5e797b0000269a29bb000026fa2fb20000243a2e12000024cbe992000072f227b700007f04907f80007ff80fbf80007f83e0fff001be60033ff8026e3c1e3f78021e4ff91fb802d8708703fe0ff83ebe03fe"
+	],
+	"tags": [
+		"portrait",
+		"character"
+	],
+	"hash": "1fdcceabdb99ce6773b62b8e7b0c06e034b6d112",
+	"added": "2026-12-01"
+}

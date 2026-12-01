@@ -1,0 +1,17 @@
+{
+	"title": "Sakura",
+	"gameId": "hanagumi-taisen-columns-2",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"01e3e45dff800101fc7f00400107ffffc0400109fffff0400090fffff88000a0ffff8c8000a0b7ff068000c607df034000de07d60f4000ff23400fc001ff6b53dfc001fffe7fffc003fffe7dffe003fffe7dffa003fffe7dffe003ffde7fffa006fffe7dff9808fffd6fffc431ff2c197fa2127e4c09be920c267c0fb24a08261c0e324410262409322210567807b422104e008038140c8700007018028781c0f010038760037870004f1c1e7880003f0ff87b00000e8bf5bc00000e72223800"
+	],
+	"tags": [
+		"portrait",
+		"character"
+	],
+	"hash": "12f347e534c5aca6400a117e4dd21455093f4fa4",
+	"added": "2026-12-01"
+}
