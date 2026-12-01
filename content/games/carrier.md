@@ -3,8 +3,10 @@
 Scripts: `tools/disc-extraction/carrier/`.
 
 Dump: Redump `Carrier (Europe) (En,Fr,De,Es)` (`.cue` and three `.bin`
-tracks; T-44901D-50 V1.001, 2000-11-20). Nothing here is marked as one
-region's: the Japanese and American discs weren't checked.
+tracks; T-44901D-50 V1.001, 2000-11-20), checked against Redump
+`Carrier (Japan)` (T-5701M V1.003, 2000-01-12). Nothing here is marked as one
+region's: the Japanese disc has the same VMU art, byte for byte (see
+[The Japanese disc](#the-japanese-disc)). The American disc wasn't checked.
 
 ## What's on the disc
 
@@ -107,6 +109,17 @@ each with the colour stored for the scanner: SAFE in green (`0x7F0ABF0A`,
 `0x8C03D160`), DANGER in red (`0x7FBF0A0A`, `0x8C03D0AC`) and OBJECT in
 yellow (`0x7FBFBF00`, `0x8C03D104`). Three more pass −1, which keeps the
 lower, smaller trace with nothing above it, and six take the label away.
+
+## The Japanese disc
+
+The Japanese program has no VMU art of its own. Its three blocks are the
+European ones byte for byte, only moved: the eight screens and their table at
+`0x8C278E60`, the memory card screens at `0x8C24299C`, the heartbeat and the
+labels at `0x8C0BFFF8`. Nothing else in it is a screen of 15s and 0s. It draws
+the same screen numbers, except that JALECO is drawn from one place instead of
+two. The monitor's set-up and label code are the same bytes; its update is too,
+apart from five addresses in its literal pool. `ICONDATA.BIN` is the same file.
+The one file only the Japanese disc has, `Y_DC_CON2.NJ`, is a 3D model.
 
 ## Save icons
 

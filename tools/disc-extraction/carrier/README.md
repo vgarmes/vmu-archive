@@ -1,7 +1,8 @@
 # Carrier
 
 Dump: `Carrier (Europe) (En,Fr,De,Es)` (Redump, `.cue` and three `.bin`
-tracks; T-44901D-50 V1.001).
+tracks; T-44901D-50 V1.001). `Carrier (Japan)` (T-5701M V1.003) was
+compared with it by hand and has the same art; the script doesn't read it.
 
 What the script found is written up in the game's notes,
 [`content/games/carrier.md`](../../../content/games/carrier.md).
