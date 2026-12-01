@@ -35,8 +35,8 @@ one, all dark on a clear screen.
 **The heart monitor's three labels at `0x8C0C32D4`**, each 48x11: SAFE,
 DANGER and OBJECT, in that order, pointed to by a table at `0x8C281600`.
 Right before them, at `0x8C0C32A4`, are the 48 signed bytes of a heartbeat:
-flat, a rise to 14, a dip to −15, a smaller bump, flat again. They're kept as
-sprites.
+flat, a rise to 14, a dip to −15, a smaller bump, flat again. The labels are
+kept as sprites, drawn at the top of the monitor's entries.
 
 **The title was inverted.** The archive's title screen, added before the disc
 was read, came from a screenshot whose dots were read the wrong way round: it
@@ -55,7 +55,7 @@ address, so every screen is copied straight.
 
 The program calls it eleven times, each with a number set just before: 2, the
 title, once (`0x8C01249A`); 3, JALECO, twice (`0x8C020240`, `0x8C02052C`);
-4, LOADING, five times; and 10, the blank screen, three times. Nothing
+4, LOADING, five times; and 10, the blank screen, three times. None of these
 animates. What leads to each call wasn't traced.
 
 **Five screens are never shown.** No call passes 0, 1, 5 or 6–9, so GAME MODE,
@@ -70,25 +70,43 @@ Another loop (`0x8C09CF3E`) sends the blank screen to all eight.
 
 ## The heart monitor
 
-During play the VMU shows a monitor the game draws live, so it isn't archived
-as a screen. One object (`0x8C57F9CC`) holds its own 48x32 buffer; each update
-(`0x8C0BBF38`, called from `0x8C01630A` and `0x8C086F5C`):
+During play the VMU shows a heart monitor the game draws live. Its five
+entries (Heart monitor, with SAFE, DANGER or OBJECT, and at a low level) were
+redrawn by re-running its update in the script, single-precision floats and
+all.
+
+One object (`0x8C57F9CC`) holds its own 48x32 buffer. `0x8C0BBC78` sets it up
+once when play starts (`0x8C01F9B4`, with a top level of 100): 8 columns, a
+step of 10, a gain of 1, the trace on row 16. Routines that would change those
+(the speed, the width, a timed change of speed, a fade) exist but are never
+called, so nothing in the game changes them. Each update (`0x8C0BBF38`, called
+from `0x8C01630A` and `0x8C086F5C`):
 
 1. clears the buffer;
 2. if a label is set, copies it into the top 11 rows;
-3. draws a trace from the heartbeat bytes, scrolling with a phase that
-   advances each update, around row 21 under a label or the middle of the
-   screen without one, its height scaled by a value from the player's state
-   (offset 314, the value the game also tests for below 0, likely health);
-4. sends the buffer in mode 1.
+3. draws 8 columns of the heartbeat, starting at the phase divided by 16, each
+   point the centre row plus the beat times a scale, truncated. Where two
+   points are 2 or more rows apart, it joins them with a line in the column
+   before;
+4. sends the buffer in mode 1;
+5. adds 10 to the phase, back to 0 when it reaches 768.
+
+So a short piece of the beat sweeps across the screen, a column every 1.6
+updates, and the screen repeats every 77 updates: 48 distinct frames. The
+entries assume one update a frame at 60 Hz, about 1.3 seconds a sweep; the
+rate of the game loop wasn't measured.
+
+The scale is the level over 100 (100 at most; below 10 counts as 10), from the
+player's state (offset 314, which the game also tests for below 0, likely
+health). At full level the beat spans most of the screen; at 10 it's almost
+flat. With a label it's also scaled by 21/32 and centred on row 21 from the
+top, under the label.
 
 The label follows the scanner the game shows on the TV. Three calls set it,
 each with the colour stored for the scanner: SAFE in green (`0x7F0ABF0A`,
 `0x8C03D160`), DANGER in red (`0x7FBF0A0A`, `0x8C03D0AC`) and OBJECT in
 yellow (`0x7FBFBF00`, `0x8C03D104`). Three more pass −1, which keeps the
-trace low with nothing above it, and six take the label away. The routines that set
-the trace's speed and width are reached without a literal address, and weren't
-traced, so the monitor's motion isn't recorded here.
+lower, smaller trace with nothing above it, and six take the label away.
 
 ## Save icons
 

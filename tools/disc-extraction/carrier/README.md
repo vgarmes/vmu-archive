@@ -12,8 +12,9 @@ What the script found is written up in the game's notes,
 DUMP="path/to/Carrier (Europe) (En,Fr,De,Es)"
 OUT=/tmp/carrier
 python3 -E ../common/disc.py "$DUMP" $OUT/files /1ST_READ.BIN /ICONDATA.BIN
-python3 -E vmu.py $OUT/files $OUT/out     # the screens, the monitor's labels, contact sheet
+python3 -E vmu.py $OUT/files $OUT/out     # the screens, the heart monitor, contact sheet
 pnpm icons:import $OUT/out/inbox
+pnpm icons:import $OUT/out/sprites        # the monitor's labels, which name its screens
 ```
 
 Run the script from this folder; it needs Pillow. It also checks the archive's

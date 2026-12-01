@@ -188,7 +188,10 @@ files and look for the screen in what comes out.
   tick (a tick every second pass of the game loop, assuming 60 Hz). Virtua
   Tennis 2 turns its title logo in 3D, a perspective projection of the logo's
   dots through the matrix library, so the turn was redrawn by re-running that
-  renderer in single-precision floats.
+  renderer in single-precision floats. Carrier's heart monitor sweeps a piece
+  of a heartbeat table across the screen with fixed settings from its set-up,
+  so its loops were redrawn by re-running its update (one a frame, assuming
+  60 Hz).
 - From captures: Sakura Taisen 3's title (100 ms a frame) and its scrolling
   banners (1 px per tick, stored as one strip; see the main README).
 - Unknown yet: Soul Calibur's fighters play at the site's default until someone

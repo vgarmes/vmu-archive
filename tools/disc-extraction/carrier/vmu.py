@@ -5,8 +5,10 @@ and check its save icon.
 
 Writes <out>/inbox/ (each screen as a PNG, dark = lit, with its sidecar, for
 `pnpm icons:import`; the ones the game never shows marked unused; the title
-replacing the archive's, which had its dots inverted; the heart monitor's three
-labels as sprites) and <out>/contact-sheet.png. The save icon is already in the
+replacing the archive's, which had its dots inverted; the heart monitor's
+loops, redrawn by re-running its update), <out>/sprites/ (the monitor's three
+labels, to import after the inbox, since they name its screens) and
+<out>/contact-sheet.png. The save icon is already in the
 archive: the script checks ICONDATA.BIN holds it, and writes nothing for it.
 
 Redump `Carrier (Europe) (En,Fr,De,Es)` (T-44901D-50 V1.001). 1ST_READ.BIN
@@ -82,6 +84,27 @@ LABEL_ENTRIES = [  # by index: slug, title, the colour the game sets with it
 # The three calls that pick a label: (call, index, the colour stored after it)
 LABEL_CALLS = [(0x8C03D160, 0, 0x7F0ABF0A), (0x8C03D0AC, 1, 0x7FBF0A0A), (0x8C03D104, 2, 0x7FBFBF00)]
 
+# The monitor's set-up (INIT, called once, from INIT_CALL, with a top level of
+# 100) and its update (UPDATE, given the player's level each time). The
+# routines that would change what INIT sets (speed, width, gain, a timed
+# change of speed, a fade) are never called, so these values hold for good.
+INIT, INIT_CALL, UPDATE = 0x8C0BBC78, 0x8C01F9B4, 0x8C0BBF38
+COLUMNS = 8       # +1560: columns drawn each update
+STEP = 10         # +1564: added to the phase each update, times 1.0
+PHASE_END = 768   # the phase goes back to 0 when it reaches this
+TOP_LEVEL = 100   # +1566: the level at which the trace is full height
+CENTRE, CENTRE_LABELLED = 16, 10  # +1578: the trace's row, counted up from the bottom
+LABELLED_SCALE = (21.0, 32.0)     # with a label, the trace is scaled by 21/32
+LOOP = -(-PHASE_END // STEP)      # 77 updates
+TICK_MS = 1000 / 60  # one update a game loop, assumed 60 Hz (not measured)
+MONITOR = [  # slug, title, label index (None: no label), level, tags
+    ('carrier-heart-monitor', 'Heart monitor', None, TOP_LEVEL, ['status']),
+    ('carrier-heart-monitor-safe', 'Heart monitor: SAFE', 0, TOP_LEVEL, ['status']),
+    ('carrier-heart-monitor-danger', 'Heart monitor: DANGER', 1, TOP_LEVEL, ['status']),
+    ('carrier-heart-monitor-object', 'Heart monitor: OBJECT', 2, TOP_LEVEL, ['status']),
+    ('carrier-heart-monitor-low-level', 'Heart monitor, low level', None, 10, ['status']),
+]
+
 
 def off(addr):
     return addr - LOAD
@@ -153,6 +176,75 @@ def check_program(b):
         # the colour is a literal stored at +56 of the scanner's state
         assert any(long(b, (j & ~3) + 4 + (word16(b, j) & 0xFF) * 4) == colour
                    for j in range(call + 4, call + 12, 2) if word16(b, j) >> 12 == 0xD)
+    check_monitor(b)
+
+
+def check_monitor(b):
+    f32 = lambda a: struct.unpack('<f', at(b, a, 4))[0]
+    # the set-up, called once with 100 (`mov #100,r4` in the delay slot)
+    assert literal_loads(b, 0x8C0BBB78) == [0x8C01F9AE] and word16(b, INIT_CALL + 2) == 0xE464
+    assert at(b, INIT + 0x22, 2) == bytes.fromhex('08e3')     # mov #8,r3   -> +1560
+    assert at(b, INIT + 0x42, 2) == bytes.fromhex('0ae3')     # mov #10,r3  -> +1564
+    assert at(b, INIT + 0x46, 2) == bytes.fromhex('10e3')     # mov #16,r3  -> +1578
+    assert at(b, INIT + 0x54, 2) == bytes.fromhex('20e2')     # mov #32,r2  -> +1576
+    assert f32(0x8C0BBDD8) == 1.0 and f32(0x8C0C3D54) == 1.0  # gain, speed factor
+    assert (f32(0x8C0BC034), f32(0x8C0BC038)) == LABELLED_SCALE
+    assert word16(b, 0x8C0BC186) == PHASE_END
+    # the label call puts the trace at row 10, taking it away at row 16
+    assert at(b, 0x8C0BBEB6, 2) == bytes.fromhex('0ae3') and at(b, 0x8C0BBEE6, 2) == bytes.fromhex('10e2')
+    # none of the wrappers that change the speed, width or fade is called
+    for w in (0x8C0BBB88, 0x8C0BBB94, 0x8C0BBBA0, 0x8C0BBBAC, 0x8C0BBBB8, 0x8C0BBBBE,
+              0x8C0BBBC4, 0x8C0BBBEE, 0x8C0BBC02, 0x8C0BBC12, 0x8C0BBC2E):
+        assert struct.pack('<I', w) not in b, hex(w)
+    # the update is the only user of the beat
+    assert literal_loads(b, BEAT) == [0x8C0BBFDE]
+
+
+def f32(x):
+    return struct.unpack('<f', struct.pack('<f', x))[0]
+
+
+def monitor_frames(b, label, level):
+    """Re-run the update (0x8C0BBF38) once per phase until it loops."""
+    beat = [v - 256 if v > 127 else v for v in at(b, BEAT, 48)]
+    level = TOP_LEVEL if level > TOP_LEVEL else 0 if level < 0 else max(level, 10)
+    scale = f32(f32(1.0 * level) / TOP_LEVEL)
+    centre = CENTRE if label is None else CENTRE_LABELLED
+    if label is not None:
+        scale = f32(f32(scale * LABELLED_SCALE[0]) / LABELLED_SCALE[1])
+    strip = at(b, long(b, LABELS + 4 * label), LABEL_W * LABEL_H) if label is not None else None
+    frames, phase = [], 0
+    for _ in range(LOOP):
+        buf = bytearray(SCREEN)
+
+        def put(x, y, v):  # 0x8C0BBDE4 (v = 8) and 0x8C0BBE18 (v = 0)
+            if 0 <= x < W and 0 <= y <= 32:
+                buf[y * W + x] = v
+
+        if strip:
+            buf[21 * W:] = strip
+        x = phase >> 4
+        prev = saved = None  # r13, and the word the code keeps at @(4,r15)
+        for n in range(COLUMNS):
+            y = centre + int(beat[x] * scale)  # ftrc: towards 0
+            put(x, y, 8)
+            if n == 0:
+                prev = saved = y
+            else:
+                step = 1 if y >= prev else -1
+                if saved == prev and abs(y - prev) >= 2:
+                    put(x - 1, prev, 0)
+                    prev += step
+                saved = prev
+                while prev != y:
+                    put(x - 1, prev, 8)
+                    prev += step
+            x = x + 1 if x + 1 < W else 0
+        frames.append(bytes(buf))
+        phase += STEP
+        if phase >= PHASE_END:
+            phase = 0
+    return frames
 
 
 def screen_image(raw, h=H):
@@ -190,8 +282,11 @@ def main(src, out):
     disc = screen_image(at(b, SCREENS + 2 * SCREEN, SCREEN))
     bits = ''.join('1' if v == 0 else '0' for v in disc.getdata())
     old = bin(int(title['frames'][0], 16))[2:].zfill(W * H)
-    assert old == ''.join('1' if c == '0' else '0' for c in bits)
-    print("the archive's title screen is the disc's, every dot inverted")
+    if old == bits:
+        print("the archive's title screen is the disc's")
+    else:
+        assert old == ''.join('1' if c == '0' else '0' for c in bits)
+        print("the archive's title screen is the disc's, every dot inverted")
 
     for k, (slug, name, state) in enumerate(CARD_ENTRIES):
         if slug is None:
@@ -201,14 +296,42 @@ def main(src, out):
         sheet_items.append((name, im))
         print(f'{CARD + SCREEN * k:#x} -> {slug} (state {state})')
 
+    for slug, name, label, level, tags in MONITOR:
+        frames = monitor_frames(b, label, level)
+        # one frame per update; back-to-back copies merged into one longer frame
+        merged, ticks = [], []
+        for k, f in enumerate(frames):
+            if merged and merged[-1] == f:
+                ticks[-1] += 1
+            else:
+                merged.append(f)
+                ticks.append(1)
+        bounds = [sum(ticks[:k]) for k in range(len(ticks) + 1)]
+        delays = [round(bounds[k + 1] * TICK_MS) - round(bounds[k] * TICK_MS) for k in range(len(ticks))]
+        poster = next(k for k in range(len(ticks)) if bounds[k] * STEP >> 4 >= 9)  # the spike in view
+        im = Image.new('1', (W, H * len(merged)), 1)
+        for k, f in enumerate(merged):
+            im.paste(screen_image(f), (0, H * k))
+        meta = dict(title=name, **BASE, tags=tags, frameDelaysMs=delays, posterFrame=poster)
+        write(inbox, slug, im, meta)
+        sheet_items.append((name, screen_image(merged[poster])))
+        print(f'heart monitor, label {label}, level {level} -> {slug} '
+              f'({LOOP} updates, {len(merged)} frames)')
+
+    # The labels go in their own folder, imported after the screens they're drawn on.
+    sprites = out / 'sprites'
+    shutil.rmtree(sprites, ignore_errors=True)
+    sprites.mkdir(parents=True)
     for k, (slug, name, _) in enumerate(LABEL_ENTRIES):
         addr = BEAT + 48 + LABEL_W * LABEL_H * k
         im = screen_image(at(b, addr, LABEL_W * LABEL_H), LABEL_H)
+        screen = next(s for s, _, label, *_ in MONITOR if label == k)
         meta = dict(title=name, **BASE, sprite=True,
-                    source=dict(file='/1ST_READ.BIN', offset=off(addr)))
-        write(inbox, slug, im, meta)
+                    source=dict(file='/1ST_READ.BIN', offset=off(addr)),
+                    drawnAt=[dict(screen=screen, x=0, y=0)])
+        write(sprites, slug, im, meta)
         sheet_items.append((name.split(': ')[1], im))
-        print(f'{addr:#x} -> {slug} (sprite)')
+        print(f'{addr:#x} -> {slug} (sprite, on {screen})')
 
     icon = json.loads((REPO / 'content/save-icons/carrier/save-file.json').read_text())
     raw = (src / 'ICONDATA.BIN').read_bytes()

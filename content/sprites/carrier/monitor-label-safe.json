@@ -11,6 +11,13 @@
 		"file": "/1ST_READ.BIN",
 		"offset": 733908
 	},
+	"drawnAt": [
+		{
+			"screen": "carrier-heart-monitor-safe",
+			"x": 0,
+			"y": 0
+		}
+	],
 	"tags": [],
 	"hash": "890d3c0955428ee3dde787f70489110a96f6ab3b",
 	"added": "2026-12-01"
