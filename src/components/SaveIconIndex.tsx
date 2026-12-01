@@ -1,25 +1,45 @@
 'use client'
 
-import Fuse from 'fuse.js'
 import Link from 'next/link'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import SaveIconImage from '@/components/SaveIconImage'
-import SearchBox, { NoMatches } from '@/components/SearchBox'
+import {
+	Combobox,
+	ComboboxContent,
+	ComboboxEmpty,
+	ComboboxInput,
+	ComboboxItem,
+	ComboboxList
+} from '@/components/ui/combobox'
 import type { SaveIconEntry } from '@/lib/save-icons'
 
+/** A game in the picker: what it's found by, and how many icons it has. */
+type GameOption = {
+	slug: string
+	name: string
+	ja?: string
+	aliases?: string[]
+	count: number
+}
+
+/** Lowercased and without accents, so "pokemon" finds "Pokémon". */
+const fold = (s: string) =>
+	s
+		.normalize('NFD')
+		.replace(/\p{Diacritic}/gu, '')
+		.toLowerCase()
+
 /**
- * The /save-icons page: every game's save icons in one grid, and a search over
- * their titles, games (name, romanized Japanese title and other names), the
- * saves' own names
- * and descriptions, and publishers, kept in the URL as ?q=.
+ * The /save-icons page: every game's save icons in one grid, and a picker
+ * that narrows it to one game (found by its name, Japanese title or other
+ * names), kept in the URL as ?game=<game id>.
  */
 export default function SaveIconIndex({ icons }: { icons: SaveIconEntry[] }) {
-	const [query, setQuery] = useState('')
+	const [gameSlug, setGameSlug] = useState<string | null>(null)
 	const [restored, setRestored] = useState(false)
-	const searchRef = useRef<HTMLInputElement>(null)
 
 	useEffect(() => {
-		setQuery(new URLSearchParams(location.search).get('q') ?? '')
+		setGameSlug(new URLSearchParams(location.search).get('game'))
 		setRestored(true)
 	}, [])
 
@@ -28,77 +48,91 @@ export default function SaveIconIndex({ icons }: { icons: SaveIconEntry[] }) {
 		history.replaceState(
 			null,
 			'',
-			query ? `?${new URLSearchParams({ q: query })}` : location.pathname
+			gameSlug
+				? `?${new URLSearchParams({ game: gameSlug })}`
+				: location.pathname
 		)
-	}, [query, restored])
+	}, [gameSlug, restored])
 
-	const fuse = useMemo(
-		() =>
-			new Fuse(icons, {
-				keys: [
-					{ name: 'game', weight: 2 },
-					{ name: 'ja', weight: 2 },
-					{ name: 'aliases', weight: 1.5 },
-					{ name: 'title', weight: 1.5 },
-					{ name: 'vmuName', weight: 0.5 },
-					{ name: 'description', weight: 0.5 },
-					{ name: 'publisher', weight: 0.5 },
-					{ name: 'year', weight: 0.5, getFn: i => String(i.year ?? '') }
-				],
-				threshold: 0.35,
-				ignoreLocation: true,
-				ignoreDiacritics: true
-			}),
-		[icons]
-	)
+	// Icons come sorted by game, so the games are too.
+	const games = useMemo(() => {
+		const bySlug = new Map<string, GameOption>()
+		for (const { gameSlug, game, ja, aliases, hasVmuIcon } of icons) {
+			const option = bySlug.get(gameSlug) ?? {
+				slug: gameSlug,
+				name: game,
+				ja,
+				aliases,
+				count: 0
+			}
+			option.count += hasVmuIcon ? 2 : 1
+			bySlug.set(gameSlug, option)
+		}
+		return [...bySlug.values()]
+	}, [icons])
 
-	const q = query.trim()
+	// An unknown ?game= shows everything rather than nothing.
+	const selected = games.find(g => g.slug === gameSlug) ?? null
 	const results = useMemo(
-		() => cards(q ? fuse.search(q).map(r => r.item) : icons),
-		[fuse, icons, q]
+		() =>
+			cards(selected ? icons.filter(i => i.gameSlug === selected.slug) : icons),
+		[icons, selected]
 	)
 	const total = useMemo(() => cards(icons).length, [icons])
-	const games = new Set(icons.map(i => i.gameSlug)).size
 
 	return (
 		<div className="flex flex-col gap-6">
 			<div className="flex flex-col gap-3">
-				<SearchBox
-					value={query}
-					onChange={setQuery}
-					placeholder="Search by game or kind of save…"
-					label="Search save icons"
-					inputRef={searchRef}
-				/>
+				<Combobox
+					items={games}
+					value={selected}
+					onValueChange={game => setGameSlug(game?.slug ?? null)}
+					itemToStringLabel={game => game.name}
+					isItemEqualToValue={(a, b) => a.slug === b.slug}
+					filter={(game, query) =>
+						[game.name, game.ja, ...(game.aliases ?? [])].some(
+							name => name !== undefined && fold(name).includes(fold(query))
+						)
+					}
+				>
+					<ComboboxInput
+						placeholder="Pick a game…"
+						aria-label="Show one game's save icons"
+						showClear
+					/>
+					<ComboboxContent>
+						<ComboboxEmpty>No game found.</ComboboxEmpty>
+						<ComboboxList>
+							{(game: GameOption) => (
+								<ComboboxItem key={game.slug} value={game}>
+									<span className="truncate">{game.name}</span>
+									<span className="text-muted-foreground ml-auto text-xs">
+										{game.count}
+									</span>
+								</ComboboxItem>
+							)}
+						</ComboboxList>
+					</ComboboxContent>
+				</Combobox>
 				<span
 					className="text-muted-foreground text-right text-sm"
 					aria-live="polite"
 				>
-					{q
+					{selected
 						? `${results.length} of ${total} icons`
-						: `${total} icons · ${games} ${games === 1 ? 'game' : 'games'}`}
+						: `${total} icons · ${games.length} ${games.length === 1 ? 'game' : 'games'}`}
 				</span>
 			</div>
 
-			{results.length === 0 ? (
-				<NoMatches
-					message={`No save icon matches “${query}”.`}
-					onClear={() => {
-						setQuery('')
-						searchRef.current?.focus()
-					}}
-				/>
-			) : (
-				<ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-					{results.map(({ icon, vmu }) => (
-						<SaveIconCard
-							key={vmu ? `${icon.id}-vmu` : icon.id}
-							icon={icon}
-							vmu={vmu}
-						/>
-					))}
-				</ul>
-			)}
+			<ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+				{results.map(({ icon, vmu }) => (
+					<SaveIconCard
+						key={vmu ? `${icon.id}-vmu` : icon.id}
+						icon={icon}
+						vmu={vmu}
+					/>
+				))}
+			</ul>
 		</div>
 	)
 }
