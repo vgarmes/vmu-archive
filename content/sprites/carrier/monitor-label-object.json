@@ -1,0 +1,17 @@
+{
+	"title": "Monitor label: OBJECT",
+	"gameId": "carrier",
+	"width": 48,
+	"height": 11,
+	"bpp": 1,
+	"frames": [
+		"18780e7e3c7e3c7c0e7e7e7e6e6c0e706e7e6e6c0e706e186e780e7c60186e7c6e7c6e186e6e6e706e186e6e6e706e186e6e6e706e183c7e7e7e7e18187c3c7e3c18"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 734964
+	},
+	"tags": [],
+	"hash": "929080b3d478ea8a112248714e27c33844972715",
+	"added": "2026-12-01"
+}

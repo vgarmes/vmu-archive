@@ -1,0 +1,17 @@
+{
+	"title": "Monitor label: DANGER",
+	"gameId": "carrier",
+	"width": 48,
+	"height": 11,
+	"bpp": 1,
+	"frames": [
+		"7818663c7e787c3c667e7e7e6e3c766e706e6e6e766e706e6e6e7e607c7e6e7e7e6f7c786e7e7e6f706c6e7e6e6e706c6e6e6e6e706c7c6e667e7e6e786e663c7e66"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 734436
+	},
+	"tags": [],
+	"hash": "c973c4533509b38108dd6c7c3301bcd65da2b21e",
+	"added": "2026-12-01"
+}

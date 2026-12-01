@@ -1,0 +1,17 @@
+{
+	"title": "Monitor label: SAFE",
+	"gameId": "carrier",
+	"width": 48,
+	"height": 11,
+	"bpp": 1,
+	"frames": [
+		"003e187e7e00007e3c7e7e0000703c70700000786e707000003c6e7c7c00003e7e7c7c00001e7e707000000e7e707000000e6e707000007e6e707e00007c6e707e00"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 733908
+	},
+	"tags": [],
+	"hash": "890d3c0955428ee3dde787f70489110a96f6ab3b",
+	"added": "2026-12-01"
+}
