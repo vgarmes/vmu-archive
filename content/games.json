@@ -219,7 +219,8 @@
 	"dino-crisis": {
 		"name": "Dino Crisis",
 		"publisher": "Capcom",
-		"year": 2000
+		"year": 2000,
+		"cover": "dino-crisis-title"
 	},
 	"disneys-dinosaur": {
 		"name": "Disney's Dinosaur"
