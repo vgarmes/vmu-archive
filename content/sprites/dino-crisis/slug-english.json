@@ -1,0 +1,17 @@
+{
+	"title": "Slug (English)",
+	"gameId": "dino-crisis",
+	"width": 32,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000000000000f422780104228000e422b80014228801e79c78000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1151622
+	},
+	"tags": [],
+	"hash": "ae7efaa346d2a0ef6b8b080910d9fa45accc169f",
+	"added": "2026-12-02"
+}

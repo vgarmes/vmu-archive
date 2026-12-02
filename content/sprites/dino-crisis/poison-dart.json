@@ -1,0 +1,17 @@
+{
+	"title": "Poison dart",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000000007193992719ce4a5425a4a5244a532564bdc47250a524a524419719272524000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1151880
+	},
+	"tags": [],
+	"hash": "dd2300b56879471476bb26364f6f5b369875d8c6",
+	"added": "2026-12-02"
+}

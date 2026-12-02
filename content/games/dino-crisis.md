@@ -2,9 +2,12 @@
 
 Scripts: `tools/disc-extraction/dino-crisis/`.
 
-Dump: Redump `Dino Crisis (Japan)` (T-1220M V1.000, 2000-07-14). The
-pieces written in katakana, and the status screen they're drawn on, are
-marked as the Japanese release's; the rest is taken to be in every release.
+Dumps: Redump `Dino Crisis (Japan)` (T-1220M V1.000, 2000-07-14) and
+`Dino Crisis (Europe)` (T-7019D-05 V1.000, 2000-10-14). The pieces written in
+katakana, and the status screen they're drawn on, are marked as the Japanese
+release's; their English versions, from the European disc, carry no region
+(the American disc hasn't been looked at), and the rest is taken to be in
+every release.
 
 ## What's on the disc
 
@@ -72,6 +75,19 @@ a place on it.
 dinosaurs from the frame count; state 10 is the only one that draws the
 lunging dinosaur, so it's marked unused. The table's entry 28 repeats the
 grenade's name and is never read.
+
+## The European disc
+
+Its `1ST_READ.BIN` (version 1.04 of `pdLcd` too) holds the same drawing
+function, at `0x8C0232B0`, instruction for instruction: only the addresses it
+loads have moved, so every screen is built the same way, slips, unset flags
+and never-set states included. Its table, at `0x8C12E62C`, has the same 41
+entries, and every image is byte for byte the Japanese one except the pieces
+with text: the weapon names (9MM, SLUG, AN.DART S, M and L, POISON DART,
+GRENADE, HEAT; SG and 40S&W are unchanged), COUNT in place of ノコリ and NO
+AMMO in place of ダンガン ナシ. The status screen with them is here as the
+English status screen, the same example. The save icon and the unwritten
+memory card icon, with its Regina, are the same too.
 
 ## Save icons
 

@@ -1,0 +1,17 @@
+{
+	"title": "Anaesthetic dart (S)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000000001921c677c07025a1294900803d612f7100602521294900102525c94900f0000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1150334
+	},
+	"tags": [],
+	"hash": "9626d2fddb746a559b177183b5cf65b70f49550a",
+	"added": "2026-12-02"
+}

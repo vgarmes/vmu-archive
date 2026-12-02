@@ -1,0 +1,17 @@
+{
+	"title": "Grenade (English)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000000000f79e89cf3c010450ca28a001779eabe8bc0114509a28a000f45e8a2f3c0000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152266
+	},
+	"tags": [],
+	"hash": "b73e5b0ca0af5e7625ea3fbedfc5e08ec4a9b8c4",
+	"added": "2026-12-02"
+}

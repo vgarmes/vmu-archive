@@ -70,8 +70,8 @@ def image(b, a):
     return w, h, at(b, a + 2, w * h)
 
 
-def table(b, i):
-    return long(b, TABLE + 4 * i)
+def table(b, i, at=TABLE):
+    return long(b, at + 4 * i)
 
 
 def check_program(b):
@@ -145,18 +145,19 @@ class Screen:
         return im
 
 
-def status_screen(b, weapon, count, bar):
+def status_screen(b, weapon, count, bar, table_at=TABLE, nokori=NOKORI):
     """State 3's screen (0x8C025C68 on): cleared, then, in the order drawn, the
     weapon's name, the count's three digits (or infinity), nokori, the health
     bar and VITALITY."""
     s = Screen()
     s.dest = 0
-    s.lagged(image(b, table(b, 18 + weapon)), lambda r, c, w: 48 * r + c)                 # 0x8C025D9E
+    t = lambda i: image(b, table(b, i, table_at))
+    s.lagged(t(18 + weapon), lambda r, c, w: 48 * r + c)                                # 0x8C025D9E
     for k, digit in enumerate((count % 10, count % 100 // 10, count // 100)):           # 0x8C025E66, EF0, F86
-        s.lagged(image(b, table(b, digit)), lambda r, c, w, k=k: 480 + 48 * r - (k + 1) * w + c)
-    s.lagged(image(b, NOKORI), lambda r, c, w: 384 + 48 * r + c)                        # 0x8C026098
-    s.linear(image(b, table(b, 11 + bar)), 1152)                                        # 0x8C02630A
-    s.linear(image(b, table(b, 16)), 768)                                               # 0x8C0263D4
+        s.lagged(t(digit), lambda r, c, w, k=k: 480 + 48 * r - (k + 1) * w + c)
+    s.lagged(image(b, nokori), lambda r, c, w: 384 + 48 * r + c)                        # 0x8C026098
+    s.linear(t(11 + bar), 1152)                                                         # 0x8C02630A
+    s.linear(t(16), 768)                                                                # 0x8C0263D4
     return s
 
 
@@ -222,6 +223,8 @@ SCREENS = [  # (title, how it's made, extra sidecar fields)
 ]
 
 STATUS, SAVES = sid('Status screen'), [sid(t) for t in ('Saving', 'Save complete', 'Save error')]
+# eu.py's status screen, with the European pieces: the rest is drawn on it alike
+STATUS_EN = sid('Status screen (English)')
 WEAPONS = ['SG', 'Slug', 'Anaesthetic (weak)', 'Anaesthetic (medium)', 'Anaesthetic (strong)',
            'Poison', '9mm', '40S&W', 'Grenade', 'Heat']
 JP_WEAPONS = {1, 2, 3, 4, 5, 8, 9}  # written in katakana
@@ -234,9 +237,9 @@ def sprites(b):
     for k, name in enumerate(['Health bar (full)', 'Health bar 2', 'Health bar 3', 'Health bar 4',
                               'Health bar (low)']):
         out.append((name, piece(image(b, table(b, 11 + k))), table(b, 11 + k),
-                    [at_(STATUS, 0, 24)] if k == EXAMPLE['bar'] else [], {}))
+                    [at_(s, 0, 24) for s in (STATUS, STATUS_EN)] if k == EXAMPLE['bar'] else [], {}))
     out.append(('Health bar (empty)', piece(image(b, EMPTY_BAR)), EMPTY_BAR, [], {}))
-    out.append(('VITALITY (inverse)', piece(image(b, table(b, 16))), table(b, 16), [at_(STATUS, 0, 16)], {}))
+    out.append(('VITALITY (inverse)', piece(image(b, table(b, 16))), table(b, 16), [at_(s, 0, 16) for s in (STATUS, STATUS_EN)], {}))
     out.append(('VITALITY', piece(image(b, table(b, 17))), table(b, 17), [], {}))
     for w, name in enumerate(WEAPONS):  # drawn one column left of the screen's edge, so no drawnAt
         out.append((name, piece(image(b, table(b, 18 + w))), table(b, 18 + w), [],
@@ -254,7 +257,8 @@ def sprites(b):
     for k in range(11):
         font.paste(piece(image(b, table(b, k))), (0, 6 * k))
     c = EXAMPLE['count']
-    digits = [at_(STATUS, x, 9) | dict(glyph=d) for x, d in ((29, c // 100), (35, c % 100 // 10), (41, c % 10))]
+    digits = [at_(s, x, 9) | dict(glyph=d) for s in (STATUS, STATUS_EN)
+              for x, d in ((29, c // 100), (35, c % 100 // 10), (41, c % 10))]
     out.append(('Ammo digits', font, table(b, 0), digits,
                 dict(glyphs=dict(height=6, width=[6] * 10 + [12]))))
     return out

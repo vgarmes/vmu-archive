@@ -16,6 +16,11 @@
 			"screen": "dino-crisis-status-screen",
 			"x": 0,
 			"y": 16
+		},
+		{
+			"screen": "dino-crisis-status-screen-english",
+			"x": 0,
+			"y": 16
 		}
 	],
 	"tags": [],

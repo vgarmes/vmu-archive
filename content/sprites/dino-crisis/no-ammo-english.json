@@ -1,0 +1,17 @@
+{
+	"title": "No ammo (English)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"000000000000000000000000089c072289c00ca208b6da200aa20faaaa2009a208a28a20089c08a289c0000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152894
+	},
+	"tags": [],
+	"hash": "94ca19c8ad389f4890dbf186a46b9783089102c7",
+	"added": "2026-12-02"
+}
