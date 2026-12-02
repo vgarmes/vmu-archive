@@ -217,7 +217,9 @@
 		"name": "DiGi Charat Fantasy"
 	},
 	"dino-crisis": {
-		"name": "Dino Crisis"
+		"name": "Dino Crisis",
+		"publisher": "Capcom",
+		"year": 2000
 	},
 	"disneys-dinosaur": {
 		"name": "Disney's Dinosaur"

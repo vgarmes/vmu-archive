@@ -1,0 +1,15 @@
+{
+	"title": "Dino Crisis title",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffffffffff0000000000001ffffffffff81c6b471145181da9575555581da957755d781daa577345181daa577575d81dab575555581c6b471545181ffffffffff8000000000000fffde104fffffffc91e4fffffffc4906fffffffe55e27ffffffe558b7ffffffe47e97ffffffeca8d3ffffff8b5c9bfffffe0812e8fffff00738881fffc7e645e807ff9ff3f10803ff03e1cbc801ff1fc2221801ff3ffb939001ff9ff4465003ffc3c44c6007fff005f5c01ffffc0303007ff"
+	],
+	"tags": [
+		"logo"
+	],
+	"hash": "ba2c2098983f8326f6b33a2c642ef0daad045786",
+	"added": "2026-12-02"
+}

@@ -1,0 +1,17 @@
+{
+	"title": "LOAD",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"003ffffffc000033c18c1c000033c924cc000033c924cc0000304904cc00003041241c00003ffffffc00003ffffffc00"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1156708
+	},
+	"tags": [],
+	"hash": "8badc91d72649dc866af0c6e6bd74eb938fbb78f",
+	"added": "2026-12-02"
+}

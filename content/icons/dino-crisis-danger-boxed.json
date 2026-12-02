@@ -1,0 +1,13 @@
+{
+	"title": "DANGER! (boxed)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffdffefff7ffffcffeffe7ffffe7fc7fcfffffe3fc7f8fffffe1f83f0fffe7e0f83e0fcff1f0701c1f1ff07010101c1ff8300000183ff8000000003ffc000000007ffdc64bdee67ff9ef6bdef63ff1a96a10961fc1af7adef60701af5adee601c1a95a50b007f1e94bdeb01ff9c94bdeb63ffc000000003ffc000000007ff8000000003ff8300000183ff07010101c1ff1f0701c1f1fe7e0f83e0fcfffe1f83f0fffffe3fc7f8fffffe7fc7fcfffffcffeffe7ffffdffefff7ff"
+	],
+	"tags": [],
+	"hash": "a57c695f8ed2abeab294168d3b0057a223af927d",
+	"added": "2026-12-02"
+}

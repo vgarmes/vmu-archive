@@ -1,0 +1,24 @@
+{
+	"title": "VITALITY (inverse)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000007ffffffffffe6648413c84ce664cc93ccc0e70ccc13ccf3e79ccc904cf3e7ffffffffffe000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152036
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-status-screen",
+			"x": 0,
+			"y": 16
+		}
+	],
+	"tags": [],
+	"hash": "931ecace3c95769ab3daa7975a25b7e04082b65c",
+	"added": "2026-12-02"
+}

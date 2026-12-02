@@ -1,0 +1,18 @@
+{
+	"title": "Anaesthetic (strong)",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000200201f7c180f1cf80104210204880a09e00f9c08041821010410026620011c60000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1154016
+	},
+	"tags": [],
+	"hash": "334fe40fdd6cb13ba5fb86a61a09b639501726ec",
+	"added": "2026-12-02"
+}

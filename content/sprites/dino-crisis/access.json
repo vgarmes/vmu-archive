@@ -1,0 +1,24 @@
+{
+	"title": "ACCESS",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 6,
+	"bpp": 1,
+	"frames": [
+		"001c73bbb800003ef7b330000036c63bb800003ec63bb8000036f7b19800003673bbb800"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1155838
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-saving",
+			"x": 0,
+			"y": 18
+		}
+	],
+	"tags": [],
+	"hash": "51fc1c0510e4c1f9bcddea13b2f09eaf362ee7c1",
+	"added": "2026-12-02"
+}

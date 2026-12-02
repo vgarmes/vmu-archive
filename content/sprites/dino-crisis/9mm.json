@@ -1,0 +1,17 @@
+{
+	"title": "9mm",
+	"gameId": "dino-crisis",
+	"width": 20,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"000000c00012000120000e7df025550c55500000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152808
+	},
+	"tags": [],
+	"hash": "1e6dae4a71600ed5993b4d1a237ca78d3493ee8f",
+	"added": "2026-12-02"
+}

@@ -1,0 +1,17 @@
+{
+	"title": "Health bar (low)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"7fffffe000007ffffe0000007fffe00000007ffc000000007f81e0000000703fe000000007ffe00000007fffe0000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1163750
+	},
+	"tags": [],
+	"hash": "62378c16fe53737fa66f7e66613112a6e316357c",
+	"added": "2026-12-02"
+}

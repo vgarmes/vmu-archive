@@ -1,0 +1,17 @@
+{
+	"title": "SG",
+	"gameId": "dino-crisis",
+	"width": 16,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"000000000e7810800cb802881e780000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1154402
+	},
+	"tags": [],
+	"hash": "f47fa7d7aa481918ad7ca8a0d6e161c2a69f8f53",
+	"added": "2026-12-02"
+}

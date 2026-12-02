@@ -1,0 +1,17 @@
+{
+	"title": "40S&W",
+	"gameId": "dino-crisis",
+	"width": 34,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000010c398880c49052a051631ca814682ebe07920a4500431ced4000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152970
+	},
+	"tags": [],
+	"hash": "618bb6525caeabd8da1dffc4ea180d8048ee4a8e",
+	"added": "2026-12-02"
+}

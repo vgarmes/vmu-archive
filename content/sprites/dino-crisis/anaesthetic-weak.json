@@ -1,0 +1,18 @@
+{
+	"title": "Anaesthetic (weak)",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000280401f7c180c007c0104210096440a09e00c9a840418210128080266200e0470000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1153244
+	},
+	"tags": [],
+	"hash": "e014046ec9773b1172e9553d7972b85f0ea952ea",
+	"added": "2026-12-02"
+}

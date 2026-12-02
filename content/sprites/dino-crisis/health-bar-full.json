@@ -1,0 +1,24 @@
+{
+	"title": "Health bar (full)",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"7fffffe17efe7ffffe0f7efe7fffe0bf7efe7ffc0fbf7efe7f81efbf7efe703fefbf7efe07ffefbf7efe7fffefbf7efe"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1162206
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-status-screen",
+			"x": 0,
+			"y": 24
+		}
+	],
+	"tags": [],
+	"hash": "5b646d25c9e936ce2021216b42ff11efce2b0c28",
+	"added": "2026-12-02"
+}

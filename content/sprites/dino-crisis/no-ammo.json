@@ -1,0 +1,18 @@
+{
+	"title": "No ammo",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"01400a0000000800400020000fb8f9d0238008824811f8101782481023900104482020200e3891c0c3c0000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1155452
+	},
+	"tags": [],
+	"hash": "df0a796f0f2959c08d28f8621bd60eca9f021b80",
+	"added": "2026-12-02"
+}

@@ -1,0 +1,53 @@
+{
+	"title": "Ammo digits",
+	"gameId": "dino-crisis",
+	"width": 12,
+	"height": 66,
+	"bpp": 1,
+	"frames": [
+		"0003004805806803000001003001001001000003004801002007800007000807800807000005005007801001000003804007000807000003004007004803000007800801001002000003004803004803000003004803800803000003184a44444a4318"
+	],
+	"glyphs": {
+		"height": 6,
+		"width": [
+			6,
+			6,
+			6,
+			6,
+			6,
+			6,
+			6,
+			6,
+			6,
+			6,
+			12
+		]
+	},
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1161752
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-status-screen",
+			"x": 29,
+			"y": 9,
+			"glyph": 0
+		},
+		{
+			"screen": "dino-crisis-status-screen",
+			"x": 35,
+			"y": 9,
+			"glyph": 1
+		},
+		{
+			"screen": "dino-crisis-status-screen",
+			"x": 41,
+			"y": 9,
+			"glyph": 5
+		}
+	],
+	"tags": [],
+	"hash": "71660de8c798c564793ec156b83c6ec35c0b9af3",
+	"added": "2026-12-02"
+}

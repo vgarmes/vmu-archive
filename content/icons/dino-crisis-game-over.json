@@ -1,0 +1,13 @@
+{
+	"title": "Game over",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000180000001e302e01ce787f5c61094a4e70cfe77d7b43c687f7ff33eddfb5d7c3b5ed9fb5d1e5a46db0b493eeade3b68413eeade79eb55beea82bde355bee8eedcc75d8e4defd61577bb1da367f986f9f6bd25108469720c2000000100040ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+	],
+	"tags": [],
+	"hash": "0436a50f37949c4d2f2f235acb7b2108e172dbe6",
+	"added": "2026-12-02"
+}

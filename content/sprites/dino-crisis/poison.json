@@ -1,0 +1,18 @@
+{
+	"title": "Poison",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 28,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000010aa01f7cabe0444c221f04b42040880407308380000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1154790
+	},
+	"tags": [],
+	"hash": "60bc6090c7d896ec4db99975d631a6ea85d5a805",
+	"added": "2026-12-02"
+}

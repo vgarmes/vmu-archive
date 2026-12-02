@@ -1,0 +1,18 @@
+{
+	"title": "Remaining",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 30,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000000000000013c900004124000104900008104000c3ce00000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1157480
+	},
+	"tags": [],
+	"hash": "223de6c656fa871e396a9cb816b360a9ed1fc437",
+	"added": "2026-12-02"
+}

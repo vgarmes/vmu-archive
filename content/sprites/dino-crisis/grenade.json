@@ -1,0 +1,18 @@
+{
+	"title": "Grenade",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 34,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0280000002001002a0fa1f00a82280403010a067cb004b740200e304008000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1155016
+	},
+	"tags": [],
+	"hash": "bf581fdd665e88cfb28bd35b4a78308a72b3e146",
+	"added": "2026-12-02"
+}

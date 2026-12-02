@@ -1,0 +1,17 @@
+{
+	"title": "Health bar 2",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"7fffffe17e007ffffe0f7e007fffe0bf7e007ffc0fbf7e007f81efbf7e00703fefbf7e0007ffefbf7e007fffefbf7e00"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1162592
+	},
+	"tags": [],
+	"hash": "4aa69cc295cec0c471e436db4c1e7c30d67ba026",
+	"added": "2026-12-02"
+}

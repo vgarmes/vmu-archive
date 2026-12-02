@@ -1,0 +1,17 @@
+{
+	"title": "VITALITY",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000000000000000000019b7bec37b3019b336c333f00f333ec330c0063336fb30c0000000000000000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1152422
+	},
+	"tags": [],
+	"hash": "ddbefefab29b0402bf6bce81133f3cec75274f85",
+	"added": "2026-12-02"
+}

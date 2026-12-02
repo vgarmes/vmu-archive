@@ -1,0 +1,17 @@
+{
+	"title": "Health bar 3",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"7fffffe100007ffffe0f00007fffe0bf00007ffc0fbf00007f81efbf0000703fefbf000007ffefbf00007fffefbf0000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1162978
+	},
+	"tags": [],
+	"hash": "8fb59de8db224b53104b1bb95d504b46ddca1b1b",
+	"added": "2026-12-02"
+}

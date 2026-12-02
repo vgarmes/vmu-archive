@@ -1,0 +1,18 @@
+{
+	"title": "Slug",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 32,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000007801401e000400027aa7c0040aac400a0840801170870000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1154532
+	},
+	"tags": [],
+	"hash": "16e81089aec292ada81d5efaab0002c4491a1701",
+	"added": "2026-12-02"
+}

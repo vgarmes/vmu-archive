@@ -1,0 +1,24 @@
+{
+	"title": "COMPLETE!",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 6,
+	"bpp": 1,
+	"frames": [
+		"1df45f63bdcc3db6db63198c31b7db6399cc31b7df6399cc3db6d87b19801df6d87b99cc"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1156128
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-save-complete",
+			"x": 0,
+			"y": 18
+		}
+	],
+	"tags": [],
+	"hash": "a7ae43cd3d8635a06ba90a4408c11820226e3819",
+	"added": "2026-12-02"
+}

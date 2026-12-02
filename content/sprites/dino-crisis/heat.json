@@ -1,0 +1,18 @@
+{
+	"title": "Heat",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 20,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000010100101f01810796100100f01000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1155290
+	},
+	"tags": [],
+	"hash": "62193c5ff699b8a41ae2c36e67b28fb68959218f",
+	"added": "2026-12-02"
+}

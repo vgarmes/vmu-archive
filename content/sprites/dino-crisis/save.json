@@ -1,0 +1,34 @@
+{
+	"title": "SAVE",
+	"gameId": "dino-crisis",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"003ffffffc00003063241c000033c924fc00003049241c00003e4104fc000030498c1c00003ffffffc00003ffffffc00"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1157094
+	},
+	"drawnAt": [
+		{
+			"screen": "dino-crisis-saving",
+			"x": 0,
+			"y": 8
+		},
+		{
+			"screen": "dino-crisis-save-complete",
+			"x": 0,
+			"y": 8
+		},
+		{
+			"screen": "dino-crisis-save-error",
+			"x": 0,
+			"y": 8
+		}
+	],
+	"tags": [],
+	"hash": "77c1c4e5a912e157541082ff651fee072fa62c55",
+	"added": "2026-12-02"
+}

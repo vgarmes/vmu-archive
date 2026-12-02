@@ -1,0 +1,18 @@
+{
+	"title": "Anaesthetic (medium)",
+	"gameId": "dino-crisis",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000000000000000080201f7c180f00f80104210200880a09e01f9808041821020810026620041c60000000000000"
+	],
+	"source": {
+		"file": "/1ST_READ.BIN",
+		"offset": 1153630
+	},
+	"tags": [],
+	"hash": "960cf135882c0597d02f35eeadf56a83ff909d8b",
+	"added": "2026-12-02"
+}
