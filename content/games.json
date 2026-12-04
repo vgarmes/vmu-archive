@@ -304,7 +304,10 @@
 		"name": "F1 World Grand Prix II"
 	},
 	"f355-challenge": {
-		"name": "F355 Challenge"
+		"name": "F355 Challenge",
+		"publisher": "Sega",
+		"year": 2000,
+		"cover": "f355-challenge-logo"
 	},
 	"fighting-force-2": {
 		"name": "Fighting Force 2"

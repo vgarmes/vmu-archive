@@ -1,0 +1,13 @@
+{
+	"title": "F355 Challenge logo",
+	"gameId": "f355-challenge",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000001ffcfe1ff3fe1ffdff3ff7fe0663833006000fe37f7f8ff00fc07e7fcff818c60600c0187e07feffdff87e07fcff9ff0000000000000002002400000006006c000000040048000000cf1cd9cf38e34dad93db69e619d9fe36d707f97fb7e77be000000000e00000000001c00000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+	],
+	"tags": ["logo"],
+	"hash": "586afbfc8493847aa60fb6a6b4d6c7cb28ccb20b",
+	"added": "2026-12-04"
+}
