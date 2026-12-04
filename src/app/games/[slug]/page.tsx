@@ -53,7 +53,7 @@ export default async function GamePage({ params }: PageProps<'/games/[slug]'>) {
 	const headerIcons = [...saveIcons]
 		.sort((a, b) => rank(a) - rank(b))
 		.slice(0, HEADER_SAVE_ICONS)
-	const allSaveIcons = `/save-icons?${new URLSearchParams({ q: game.name })}`
+	const allSaveIcons = `/save-icons?${new URLSearchParams({ game: game.slug })}`
 	const meta = [game.publisher, game.year].filter(Boolean).join(' ')
 
 	// The page's sections as tabs, screens first; only those the game has.
