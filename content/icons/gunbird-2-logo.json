@@ -1,0 +1,13 @@
+{
+	"title": "Gunbird 2 logo",
+	"gameId": "gunbird-2",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffffffffffffffffffffe00fffffffff9ff7fffffffe600bfffffffd8005fffffffa0002fffffff400037fffffe800037fffffd00e037fffffa01e037fffff7ffc077ffff83ff80e3ffff7ffffffdfffecb5a3466fffdbb5ad5bb7ffd7b4ad5adbffd4b4a346dbffd6b52d5adbffdab52d5abbffeccda35a7bfff7fffffff7fffbe03fffeffffc407ffc1ffffe8000077ffffd00000efffffa00001dfffff400003bffffeffffff7fffff7ffffeffffff800001ffffffffffffffff"
+	],
+	"tags": ["logo"],
+	"hash": "17fd397aea91f9ecf1cef84d7df7897721ef9073",
+	"added": "2026-12-07"
+}

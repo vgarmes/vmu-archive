@@ -82,7 +82,8 @@ Every game so far did it differently. What has turned up:
   (whose boot file is named `00MMXDC.BIN`), Dead or Alive 2, Cannon Spike (laid out for
   `0x0C010000`), Marvel vs. Capcom
   (whose boot file is named `0.BIN`), Carrier, Cosmic Smash, Dino Crisis,
-  F355 Challenge (laid out for `0x0C010000` too).
+  F355 Challenge (laid out for `0x0C010000` too), Gunbird 2 (copied onto the
+  stack before each send).
 - In the game's own program, loaded by a small `1ST_READ.BIN`: Metropolis
   Street Racer's `MSR.BIN` (it runs from `0x8C010000`; string pointers give
   the base away), and Rainbow Cotton's overlays `TITLE.BIN`, `GAME.BIN`,
@@ -138,7 +139,7 @@ colour textures; the real art was found by following the code that loads it.
 | 1 bit per dot, inverted  | Power Stone's title (the game inverts it again before sending)                                                                                                                                                                                                                                     |
 | 1 bit per dot, masked    | Power Stone Mini: each row is the mask's bytes, then the image's                                                                                                                                                                                                                                   |
 | 1 byte per dot, mirrored | Berserk                                                                                                                                                                                                                                                                                            |
-| 1 byte per dot, as shown | Tokyo Bus Guide: `0x0F` lit, 0 not, after a frame count; Resident Evil 3: likewise, no count; Border Down, Guilty Gear X, Mars Matrix, Cannon Spike and Cosmic Smash: 8 lit, 0 not; Napple Tale: 255 lit, 0 not; Dino Crisis: 15 lit, after a width and a height byte                              |
+| 1 byte per dot, as shown | Tokyo Bus Guide: `0x0F` lit, 0 not, after a frame count; Resident Evil 3: likewise, no count; Border Down, Guilty Gear X, Mars Matrix, Cannon Spike and Cosmic Smash: 8 lit, 0 not; Napple Tale: 255 lit, 0 not; Dino Crisis: 15 lit, after a width and a height byte; Gunbird 2: 15 lit, 0 not    |
 | 1 byte per dot, rows up  | Marvel vs. Capcom: `0x0F` lit, 0 not, bottom row first (its save icon's frames too); Carrier: likewise (15 lit, and its heart monitor's labels too)                                                                                                                                                |
 | 1 byte per dot, a sheet  | Sonic Shuffle's hand: one 48x32 sheet of 8 (lit) or 0, cut by a rectangle table                                                                                                                                                                                                                    |
 | A two-colour BMP         | Spider-Man: 8 bits a dot, its palette white then black, black lit, rows bottom up                                                                                                                                                                                                                  |
@@ -237,6 +238,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Dino Crisis                      | JP V1.000 and EU V1.000 (2000, Capcom), Redump             | [`dino-crisis/`](dino-crisis/)                       | [dino-crisis](../../content/games/dino-crisis.md)                                                                         |
 | Hanagumi Taisen Columns 2        | JP (2000, Sega), Redump                                    | [`hanagumi-columns-2/`](hanagumi-columns-2/)         | [hanagumi-taisen-columns-2](../../content/games/hanagumi-taisen-columns-2.md)                                             |
 | F355 Challenge                   | JP V1.003 (2000, Sega), Redump                             | [`f355-challenge/`](f355-challenge/)                 | [f355-challenge](../../content/games/f355-challenge.md)                                                                   |
+| Gunbird 2                        | EU V1.000 (2000, Capcom), Redump                           | [`gunbird-2/`](gunbird-2/)                           | [gunbird-2](../../content/games/gunbird-2.md)                                                                             |
 | Virtua Tennis 2                  | EU (2001, Sega), Redump                                    | [`vt2/`](vt2/)                                       | [virtua-tennis-2](../../content/games/virtua-tennis-2.md)                                                                 |
 | Vampire Chronicle                | JP (2000, Capcom), Redump                                  | [`vampire/`](vampire/)                               | [vampire-chronicle-for-matching-service](../../content/games/vampire-chronicle-for-matching-service.md)                   |
 | Rainbow Cotton                   | JP V1.009 (1999, Success), Redump                          | [`rainbow-cotton/`](rainbow-cotton/)                 | [rainbow-cotton](../../content/games/rainbow-cotton.md)                                                                   |
