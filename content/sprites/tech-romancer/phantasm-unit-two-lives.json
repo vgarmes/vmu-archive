@@ -1,0 +1,21 @@
+{
+	"title": "Phantasm Unit: two lives",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 7,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffeff7ffffffffc7e3ffffffffc7e3ffffffff83c1ffffffff93c9ffffffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 12397
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"banner"
+	],
+	"hash": "6bf8b4522b487a213d7b589fa81043ed49988670",
+	"added": "2026-12-08"
+}

@@ -1,0 +1,17 @@
+{
+	"title": "High score: Phantasm Unit",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"0fffffffbfb808db368ce6e80b5ad2db5a480b5ad2db4e4808c214d872a80bdad4db5aa80bdad6db66e80e7fffffffb80000b5a880000000b4ad80000000b4ad00000000b52d00000000b52d00000000cdad000007fbffffffc005ae7398c66005adad6b5da0042cef68c4e005af2f6adf2005adad6b5da005ae739b466007fbdeffffc000000000000000000000000000000000e46000000000ae8000000000e460000000008410000000008660000000000000000000000000000000000000"
+	],
+	"tags": [
+		"minigame",
+		"menu",
+		"mugen-gattai"
+	],
+	"hash": "1e9d0f5398cd2debd3903da48066e107cf37cbd6",
+	"added": "2026-12-08"
+}

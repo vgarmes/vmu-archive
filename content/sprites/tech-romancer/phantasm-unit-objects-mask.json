@@ -1,0 +1,23 @@
+{
+	"title": "Phantasm Unit: objects (mask)",
+	"gameId": "tech-romancer",
+	"width": 16,
+	"height": 42,
+	"bpp": 1,
+	"frames": [
+		"fe00ff00ff00ff00ff00ff00fe007f00ff00ff00ff00ff00ff007f00f000ff00ff00ff00ff00f00000000f00ff00ff00ff00ff000f000000e000fe00ff007f00ff00fe00e00007007f00ff00fe00ff007f000700"
+	],
+	"glyphs": {
+		"height": 7
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 15281
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai"
+	],
+	"hash": "7e9ba3f206d28e58829157ccbc91e0d5bd7b4af0",
+	"added": "2026-12-08"
+}

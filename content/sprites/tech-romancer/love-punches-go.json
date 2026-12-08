@@ -1,0 +1,21 @@
+{
+	"title": "Love & Punches: GO!",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 12,
+	"bpp": 1,
+	"frames": [
+		"0000000000007ffffffffffe7fff8f1cfffe7fff366cfffe7fff366cfffe7fff3e6cfffe7fff266cfffe7fff366ffffe7fff060dfffe7fff8f1cfffe7ffffffffffe000000000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 62449
+	},
+	"tags": [
+		"minigame",
+		"love-and-punch",
+		"banner"
+	],
+	"hash": "45d0b1a6eccefc48aa21387015ff6f30727634dd",
+	"added": "2026-12-08"
+}

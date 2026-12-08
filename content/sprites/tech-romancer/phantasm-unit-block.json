@@ -1,0 +1,20 @@
+{
+	"title": "Phantasm Unit: block",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"fffefcf8f0e0c080"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 9939
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai"
+	],
+	"hash": "a578f04f80fe8a140e9e0a2063951db5ed34f5ab",
+	"added": "2026-12-08"
+}

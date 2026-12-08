@@ -1,0 +1,25 @@
+{
+	"title": "Love & Punches: timer tens",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"808080808080807f8c9c8c8c8c9e807f9ca6869cb0be807f9ca68c86a69c807f"
+	],
+	"glyphs": {
+		"height": 8
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 62977
+	},
+	"tags": [
+		"minigame",
+		"love-and-punch",
+		"font",
+		"digits"
+	],
+	"hash": "a098aa6c0186232a8e52dcf6a77f7d26a2072560",
+	"added": "2026-12-08"
+}

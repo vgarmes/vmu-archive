@@ -104,7 +104,8 @@ Every game so far did it differently. What has turned up:
   VMS image inside Power Stone's `1ST_READ.BIN`, and Jet Set Radio's graffiti
   viewer, the first member of `JETRADIO/SYSOPTION.AFS`, and Marvel vs.
   Capcom 2's VS.COM, `/VS4.BIN`, which the game writes to the memory card,
-  and Kikaioh Mini, `/GAME/KIKAIOH.BIN` (Power Stone Mini's engine), and
+  and Kikaioh Mini, `/GAME/KIKAIOH.BIN` (Power Stone Mini's engine;
+  Tech Romancer Mini, `/GAME/ROMANCER.BIN`, in Europe), and
   Tokyo Bus Guide's traffic sign quiz, `/SYSTEM/PDAQUIZ.BIN`, and Sengoku Turb
   F.I.D.'s VMChan and Dot I Love Me, `/VMCHAN/DAT/*._VM` and
   `/USERDOT/DAT/DOTILOVE._VM`. Find one by its VMS header
@@ -233,7 +234,7 @@ The code also says what the game never shows: screens nothing calls are marked
 | Tokyo Bus Guide                  | JP Rev A V2.000 (1999, Fortyfive), Redump                  | [`tokyo-bus/`](tokyo-bus/)                           | [tokyo-bus-guide](../../content/games/tokyo-bus-guide.md)                                                                     |
 | Border Down                      | JP v1.000 (2003, G.rev), Redump                            | [`border-down/`](border-down/)                       | [border-down](../../content/games/border-down.md)                                                                             |
 | Soul Calibur (partly imported)   | US v1.000 (1999, Namco)                                    | [`soulcalibur/`](soulcalibur/)                       | [soul-calibur](../../content/games/soul-calibur.md)                                                                           |
-| Choukou Senki Kikaioh (partly)   | JP V1.003 (1999, Capcom), Redump                           | [`kikaioh/`](kikaioh/)                               | [tech-romancer](../../content/games/tech-romancer.md)                                                                         |
+| Choukou Senki Kikaioh            | JP V1.003 and EU V1.002 (1999, Capcom), Redump             | [`kikaioh/`](kikaioh/)                               | [tech-romancer](../../content/games/tech-romancer.md)                                                                         |
 | Capcom vs. SNK                   | JP Rev A (2000, Capcom), Redump                            | [`cvs/`](cvs/)                                       | [capcom-vs-snk-millennium-fight-2000](../../content/games/capcom-vs-snk-millennium-fight-2000.md)                             |
 | Capcom vs. SNK 2                 | JP V1.001 (2001, Capcom), Redump                           | [`cvs2/`](cvs2/)                                     | [capcom-vs-snk-2](../../content/games/capcom-vs-snk-2.md)                                                                     |
 | Cannon Spike                     | EU V1.000 (2001, Capcom), Redump                           | [`cannon-spike/`](cannon-spike/)                     | [cannon-spike](../../content/games/cannon-spike.md)                                                                           |

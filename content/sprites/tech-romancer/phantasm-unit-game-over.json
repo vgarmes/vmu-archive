@@ -1,0 +1,21 @@
+{
+	"title": "Phantasm Unit: GAME OVER",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 7,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffff8ceb1e6d11ff7b557dad76ff48551dad11ff6b557db376ff8b551e7316fffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 35732
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"banner"
+	],
+	"hash": "8b730ffa5f7b7087bb25fa212914f9390193327a",
+	"added": "2026-12-08"
+}

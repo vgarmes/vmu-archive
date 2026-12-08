@@ -1,0 +1,21 @@
+{
+	"title": "Phantasm Unit: one life",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 7,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffffff7ffffffffffe3ffffffffffe3ffffffffffc1ffffffffffc9fffffffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 12439
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"banner"
+	],
+	"hash": "b37ac9f522d27231b404d05c4d5f6332d4e290ab",
+	"added": "2026-12-08"
+}

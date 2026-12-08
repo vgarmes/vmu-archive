@@ -1,0 +1,25 @@
+{
+	"title": "Rock-Paper-Scissors: digits",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 80,
+	"bpp": 1,
+	"frames": [
+		"386c6c6c6c6c38001838181818183c00386c0c1830607c00386c0c180c6c3800606c6c6c7c0c0c007c60780c0c4c3800386c60786c6c38007c0c181030303000386c6c386c6c3800386c6c3c0c6c3800"
+	],
+	"glyphs": {
+		"height": 8
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 19398
+	},
+	"tags": [
+		"minigame",
+		"janken-fight",
+		"font",
+		"digits"
+	],
+	"hash": "2ec664edac6b0d50f075adef62981fc316006c0b",
+	"added": "2026-12-08"
+}

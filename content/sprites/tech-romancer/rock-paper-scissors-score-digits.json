@@ -1,0 +1,25 @@
+{
+	"title": "Rock-Paper-Scissors: score digits",
+	"gameId": "tech-romancer",
+	"width": 16,
+	"height": 80,
+	"bpp": 1,
+	"frames": [
+		"fffffe3ffd9ffd9ffd9ffd9ffd9ffe3ffffffe7ffc7ffe7ffe7ffe7ffe7ffc3ffffffe3ffd9fff9fff9ffe3ffdfffc1ffffffe3ffd9fff9fff3fff9ffd9ffe3ffffffefffdfffd3ffb3ffb3ff81fff3ffffffc1ffdfffc3fff9fff9fff9ffc3ffffffe3ffddffdfffc3ffd9ffd9ffe3ffffffc1fff9fffbfff7fff7ffe7ffe7ffffffe3ffd9ffd9ffe3ffd9ffd9ffe3ffffffe3ffd9ffd9ffe1fff9ffd9ffe3f"
+	],
+	"glyphs": {
+		"height": 8
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 19238
+	},
+	"tags": [
+		"minigame",
+		"janken-fight",
+		"font",
+		"digits"
+	],
+	"hash": "c4988c585bc29c7ba64e5d9fb5460df030302d88",
+	"added": "2026-12-08"
+}

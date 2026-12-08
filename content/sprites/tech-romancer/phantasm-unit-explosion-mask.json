@@ -1,0 +1,20 @@
+{
+	"title": "Phantasm Unit: explosion (mask)",
+	"gameId": "tech-romancer",
+	"width": 24,
+	"height": 16,
+	"bpp": 1,
+	"frames": [
+		"1ff8003ffc003ffe007fff007fff00ffff00ffff00ffff00ffff00ffff00ffff007fff007fff007ffe003ffc001ff000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 12497
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai"
+	],
+	"hash": "cafcb3b7f04b9050651c5f1abbcbfd0808e592ef",
+	"added": "2026-12-08"
+}

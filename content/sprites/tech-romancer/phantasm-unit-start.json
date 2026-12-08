@@ -1,0 +1,21 @@
+{
+	"title": "Phantasm Unit: START",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 7,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffffff1066307ffffefddaddffffff3dc23dffffffdddabdfffffe3ddaddfffffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 35690
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"banner"
+	],
+	"hash": "c519c08ad47f45706b17838e0b2cd2ecdcef0edb",
+	"added": "2026-12-08"
+}

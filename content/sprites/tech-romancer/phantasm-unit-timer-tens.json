@@ -1,0 +1,25 @@
+{
+	"title": "Phantasm Unit: timer tens",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 50,
+	"bpp": 1,
+	"frames": [
+		"2050505020206020207060102040706010201060404050701070406010607040705070701020404020502050207050701070"
+	],
+	"glyphs": {
+		"height": 5
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 12297
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"font",
+		"digits"
+	],
+	"hash": "4fc0310c745f7b4bab46ba26927b0f7233611e15",
+	"added": "2026-12-08"
+}

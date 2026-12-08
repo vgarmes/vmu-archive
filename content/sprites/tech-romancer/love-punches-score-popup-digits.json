@@ -1,0 +1,25 @@
+{
+	"title": "Love & Punches: score popup digits",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 104,
+	"bpp": 1,
+	"frames": [
+		"00060a0a0a0c000000040c0404040000000e0204080e0000000e0204020c00000002060a0e020000000e080c020c00000006080e0a0c0000000e02040404000000060a040a0c000000060a0e0202000000000000000000000000040e040000000000000e00000000"
+	],
+	"glyphs": {
+		"height": 8
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 63177
+	},
+	"tags": [
+		"minigame",
+		"love-and-punch",
+		"font",
+		"digits"
+	],
+	"hash": "9816e36ecccbc33e0fdf7e23c19b4b352063e843",
+	"added": "2026-12-08"
+}

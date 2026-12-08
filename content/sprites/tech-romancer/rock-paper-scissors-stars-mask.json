@@ -1,0 +1,20 @@
+{
+	"title": "Rock-Paper-Scissors: stars (mask)",
+	"gameId": "tech-romancer",
+	"width": 16,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"00000000000000000000000000000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 32666
+	},
+	"tags": [
+		"minigame",
+		"janken-fight"
+	],
+	"hash": "99c9fe8bef3cfb935e6027f2e13bd5dc58a3276e",
+	"added": "2026-12-08"
+}

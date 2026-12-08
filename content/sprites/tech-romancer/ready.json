@@ -1,0 +1,21 @@
+{
+	"title": "READY",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffffe0e1c609e7fff3679324cff07361b3361e0070e783373e0ff267b3273ffff221320e1ffffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 35422
+	},
+	"tags": [
+		"minigame",
+		"unused",
+		"banner"
+	],
+	"hash": "c64454eee6cb5ea5a6bbb5b45be6a7d18f84b34b",
+	"added": "2026-12-08"
+}

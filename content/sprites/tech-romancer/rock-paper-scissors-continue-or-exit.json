@@ -1,0 +1,21 @@
+{
+	"title": "Rock-Paper-Scissors: continue or exit",
+	"gameId": "tech-romancer",
+	"width": 40,
+	"height": 20,
+	"bpp": 1,
+	"frames": [
+		"6325ed2d78d6a4cd2d60d6b4cdad60c6b4cdad78c6bccded60d6bccded60d6b4cdad606334cda6780000000000000000000000000000000000000000f4b7800000c6b3000000c6b3000000f333000000c333000000c5b3000000c5b3000000f4b3000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 23142
+	},
+	"tags": [
+		"minigame",
+		"janken-fight",
+		"letters"
+	],
+	"hash": "aa7664dcd3dad19f68c30be46b438288735903c8",
+	"added": "2026-12-08"
+}

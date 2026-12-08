@@ -1,0 +1,20 @@
+{
+	"title": "Phantasm Unit: partner",
+	"gameId": "tech-romancer",
+	"width": 24,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"0000000800001c00001c00003e00007f0000360000000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 13681
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai"
+	],
+	"hash": "8bdce41034135cd72fb9cdfc38cdace0d1849223",
+	"added": "2026-12-08"
+}

@@ -1,0 +1,25 @@
+{
+	"title": "Phantasm Unit: result digits (right)",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 60,
+	"bpp": 1,
+	"frames": [
+		"000e0a0a0a0e00040c040404000e020e080e000e020e020e000a0a0a0e02000e080e020e000e080e0a0e000e02020202000e0a0e0a0e000e0a0e020e"
+	],
+	"glyphs": {
+		"height": 6
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 18071
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"font",
+		"digits"
+	],
+	"hash": "a48a62f4502d087f14a618cd2d796308c575b065",
+	"added": "2026-12-08"
+}

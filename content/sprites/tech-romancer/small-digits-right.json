@@ -1,0 +1,24 @@
+{
+	"title": "Small digits (right)",
+	"gameId": "tech-romancer",
+	"width": 8,
+	"height": 60,
+	"bpp": 1,
+	"frames": [
+		"060a0a0a0c00040c040404000e0204080e000e0204020c0002060a0e02000e080c020c0006080e0a0c000e0204040400060a040a0c00060a0e020200"
+	],
+	"glyphs": {
+		"height": 6
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 34922
+	},
+	"tags": [
+		"minigame",
+		"font",
+		"digits"
+	],
+	"hash": "485924ba1c1c0671984f6b22919b375081bae24a",
+	"added": "2026-12-08"
+}

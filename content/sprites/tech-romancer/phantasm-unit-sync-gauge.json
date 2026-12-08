@@ -1,0 +1,24 @@
+{
+	"title": "Phantasm Unit: sync gauge",
+	"gameId": "tech-romancer",
+	"width": 16,
+	"height": 72,
+	"bpp": 1,
+	"frames": [
+		"0000000e000a000a000a000e0000000e000a000e0002000e0000004e004a004e004a004e000000ee002200e2008200e2000000ee002800ee002a00ee0000008e00a800ae00e2002e000000e8008a00ea002e00e2000000ee008200ee00a200ee000000ee0022002e0028002e000000e400a400e400a400e4000000ee00aa00ea002a00ee000002ee02aa02aa02aa02ee"
+	],
+	"glyphs": {
+		"height": 6
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 17867
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"digits"
+	],
+	"hash": "4c6a1ec3995f05d0a76602cc5054a562bd98190e",
+	"added": "2026-12-08"
+}

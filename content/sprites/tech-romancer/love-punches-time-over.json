@@ -1,0 +1,21 @@
+{
+	"title": "Love & Punches: TIME OVER",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 12,
+	"bpp": 1,
+	"frames": [
+		"0000000000007ffffffffffe6127438cd08e73224f34d39673224f34d39673204334d09673254f34338e73254f36339673274f0673967327438f70967ffffffffffe000000000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 62521
+	},
+	"tags": [
+		"minigame",
+		"love-and-punch",
+		"banner"
+	],
+	"hash": "765b21cd4f259544794da8d8d98106b2f4179ecf",
+	"added": "2026-12-08"
+}

@@ -1,0 +1,20 @@
+{
+	"title": "Rock-Paper-Scissors: VS plate",
+	"gameId": "tech-romancer",
+	"width": 24,
+	"height": 10,
+	"bpp": 1,
+	"frames": [
+		"ffffffff3387ff3333ff333fff8787ff87f3ffcf33ffcf87ffffffffffff"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 20190
+	},
+	"tags": [
+		"minigame",
+		"janken-fight"
+	],
+	"hash": "2323854f8f1952a95debd0e5f344cc97170eb628",
+	"added": "2026-12-08"
+}

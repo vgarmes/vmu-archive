@@ -1,0 +1,24 @@
+{
+	"title": "Rock-Paper-Scissors: stage numbers",
+	"gameId": "tech-romancer",
+	"width": 24,
+	"height": 200,
+	"bpp": 1,
+	"frames": [
+		"fffffffcfffff8fffffcffff1cffff1cfffffcfffff87ffffffffffffffffffffffc3ffff99fffff9fff1e3fff1cfffff9fffff81ffffffffffffffffffffffc3ffffb9fffff9fff1e3fff1f9ffffb9ffffc3ffffffffffffffffffffffe7ffffefffffcffff1d3fff193ffff81fffff3ffffffffffffffffffffff81ffffbfffff83fff1f9fff1f9ffffb9ffffc3ffffffffffffffffffffffc3ffffbdffffbffff183fff1b9ffffb9ffffc3ffffffffffffffffffffff81ffffb9fffff9fff1f3fff1e7ffffe7ffffe7ffffffffffffffffffffff83ffffb9ffffb9fff1c3fff1b9ffffb9ffffc1ffffffffffffffffffffffc3ffffb9ffffb9fff1c1fff1f9ffffb9ffffc3ffffffffffffffffffffff31ffffacffffacfff1acfff1acffffacffffb1ffffffffffffffffffffff33ffffa3ffffb3fff1b3fff1b3ffffb3ffffa1ffffffffffffffffffffff30ffffa67fffbe7ff1b8fff1b3ffffa7ffffa07fffffffffffffffffffff30ffffae7fffbe7ff1b8fff1be7fffae7fffb0ffffffffffffffffffffff39ffffbbffffb3fff1b4fff1a4ffffa07fffbcffffffffffffffffffffff207fffafffffa0fff1be7ff1be7fffae7fffb0ffffffffffffffffffffff30ffffaf7fffaffff1a0fff1ae7fffae7fffb0ffffffffffffffffffffff207fffae7fffbe7ff1bcfff1b9ffffb9ffffb9ffffffffffffffffffffff20ffffae7fffae7ff1b0fff1ae7fffae7fffb07fffffffffffffffffffff30ffffae7fffae7ff1b07ff1be7fffae7fffb0ffffffffffffffffffffff871fff32cffff2cff1c6cff19ecfff3ecfff031ffffffffffffff"
+	],
+	"glyphs": {
+		"height": 10
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 20220
+	},
+	"tags": [
+		"minigame",
+		"janken-fight",
+		"digits"
+	],
+	"hash": "0f207b6af767454cc2b02e01b921261c7f2350b4",
+	"added": "2026-12-08"
+}

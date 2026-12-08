@@ -1,0 +1,21 @@
+{
+	"title": "Menu header (Japanese)",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 8,
+	"bpp": 1,
+	"frames": [
+		"1ffffffffff820001000000420005700000420002037000420005010000420008fb800042000000000041ffffffffff8"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 35122
+	},
+	"tags": [
+		"minigame",
+		"unused",
+		"menu"
+	],
+	"hash": "c5c794a592b23f34ae85a6edbb032ceba50982ff",
+	"added": "2026-12-08"
+}

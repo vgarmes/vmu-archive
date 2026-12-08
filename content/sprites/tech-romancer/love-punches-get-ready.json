@@ -1,0 +1,21 @@
+{
+	"title": "Love & Punches: GET READY",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 12,
+	"bpp": 1,
+	"frames": [
+		"0000000000007ffffffffffe730878c331b6653cf94e52b6653cf94e5296670cf94252ce613cf8ce12ce653cf94e52ce613cf94e50ce730cf94251ce7ffffffffffe000000000000"
+	],
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 62377
+	},
+	"tags": [
+		"minigame",
+		"love-and-punch",
+		"banner"
+	],
+	"hash": "f4a302620aa334edff2a2566d059ba1b7f72caf1",
+	"added": "2026-12-08"
+}

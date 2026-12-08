@@ -1,0 +1,24 @@
+{
+	"title": "Rock-Paper-Scissors: WIN!, LOSE and GAME OVER",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 21,
+	"bpp": 1,
+	"frames": [
+		"fffffffffffffffbedbb7ffffffbed9b7ffffffd5dab7ffffffd5db3fffffffebdbb7ffffffffffffffffffffffffffffffdf3887ffffffded7bfffffffded987ffffffdedebfffffffc33187ffffffffffffffffffffffffffff19d63e6e88fef6aafdaebb7e90aa3dae88fed6aafdb5baff16aa3e7b8a7ffffffffffff"
+	],
+	"glyphs": {
+		"height": 7
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 20840
+	},
+	"tags": [
+		"minigame",
+		"janken-fight",
+		"banner"
+	],
+	"hash": "4423aec869b060fa26bab6a1f5bc791f308a4dc2",
+	"added": "2026-12-08"
+}

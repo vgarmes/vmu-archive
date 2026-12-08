@@ -1,0 +1,17 @@
+{
+	"title": "High score: Rock-Paper-Scissors",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"3eeffbeffff823bb6a3b188c2d555ad56bb42d573ed568b423571a311b8c2b555ef57bac2dbb6a9548b43fffffffdffc339b39cc73002d6ad6b5ad00277a73b5a700397b9cb479002d6ad6b56d00339b39cdb3003ffffffffe002d739cc633002d6d6b5aed0021677b5a27002d797b46f9002d6d6b56ed002d739cda33003fdef7fffe0000000000000000000000000000000000e46000000000ae8000000000e460000000008410000000008660000000000000000000000000000000000000"
+	],
+	"tags": [
+		"minigame",
+		"menu",
+		"janken-fight"
+	],
+	"hash": "cad766e25b502fbb884d43aa7795508b5c09eb97",
+	"added": "2026-12-08"
+}

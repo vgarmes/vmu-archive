@@ -1,0 +1,24 @@
+{
+	"title": "Phantasm Unit: STAGE 1-5",
+	"gameId": "tech-romancer",
+	"width": 48,
+	"height": 35,
+	"bpp": 1,
+	"frames": [
+		"ffffffffffffffc419c43bffffbf76bdf3ffffcf70a47bfffff776b5fbffff8f76c431ffffffffffffffffffffffffffffc419c433ffffbf76bdedffffcf70a47bfffff776b5f7ffff8f76c421ffffffffffffffffffffffffffffc419c423ffffbf76bdf9ffffcf70a473fffff776b5f9ffff8f76c423ffffffffffffffffffffffffffffc419c42fffffbf76bdebffffcf70a46bfffff776b5e1ffff8f76c43bffffffffffffffffffffffffffffc419c421ffffbf76bdefffffcf70a461fffff776b5fdffff8f76c421ffffffffffffff"
+	],
+	"glyphs": {
+		"height": 7
+	},
+	"source": {
+		"file": "/GAME/ROMANCER.BIN",
+		"offset": 35480
+	},
+	"tags": [
+		"minigame",
+		"mugen-gattai",
+		"banner"
+	],
+	"hash": "490b8fc5e4a575cc8e5a25dcbad097c091da40aa",
+	"added": "2026-12-08"
+}
