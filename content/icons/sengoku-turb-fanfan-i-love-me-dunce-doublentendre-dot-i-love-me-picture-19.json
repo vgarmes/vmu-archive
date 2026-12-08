@@ -1,0 +1,16 @@
+{
+	"title": "Dot I Love Me: picture 19",
+	"gameId": "sengoku-turb-fanfan-i-love-me-dunce-doublentendre",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"00300000180000480000240000440000440000420000840000818fe302000080f83e02000081c00702000043000184000040000004000040000004000047ffffc4000025a82b48400425901348482424f83e48101425244948000013244990003012f83e900c0391000110c0028887c22340026440044440fffffffffffffffffffff01ffc03fffff4dffdfbffff84dffc0383ffbf9fffffbb00041fffff8b7f549fffffeb00149ff80008ffa45ffbfe7effad5ff80000ff8d1fffffffffe1ff"
+	],
+	"tags": [
+		"minigame"
+	],
+	"hash": "d7a0fb37f9e860da97c8be7bcacdfd164481aa59",
+	"added": "2026-12-08"
+}

@@ -1,0 +1,16 @@
+{
+	"title": "Race: face",
+	"gameId": "sengoku-turb-fanfan-i-love-me-dunce-doublentendre",
+	"region": "ntsc-j",
+	"width": 48,
+	"height": 32,
+	"bpp": 1,
+	"frames": [
+		"ff1f800077ffff30c000c1ffff60effcc0ffff607ffff07fff70fc00fcffff78c1e03fffff7f87bc1fffff7f1f0f0fffff1f3fff07ffff0f7800c6ffff1efc00c6fffffcffffc3ffffffc00073ffffff800021ffff3b7803d1ffff3ffc07f1ffff3ffc07f0ffff3f7803d9ffffff800031ffffffc0e071ffffcfe1f8f1ffffcff803e1ffff0fbfff61ffff0fe00061ffff0ffffee3ffff0ffffcc3ffff0ff80183ffff0dfc01ffffff0cfff7fcffff0fffffc4ffff07fffffcffff0003f000ff"
+	],
+	"tags": [
+		"portrait"
+	],
+	"hash": "6f0c02f0841a3257ecf29ca1dbf0e153bf5241fd",
+	"added": "2026-12-08"
+}
